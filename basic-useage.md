@@ -30,4 +30,4 @@ options.expType     = '2AFC';   % choose 2-AFC as the paradigm of the experiment
 With those ingredients a simple call to psignifit will fit your function: 
 res = psignifit(data,options);
 
-You can find a list of the possible options here in the wiki.
+You can find a list of the [possible options](https://github.com/wichmann-lab/psignifit/wiki/the-options-struct) here in the wiki.
