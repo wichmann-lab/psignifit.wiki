@@ -1,4 +1,4 @@
-First install the toolbox. When you did so, you can fit psychometric functions as follows:
+First [install](https://github.com/wichmann-lab/psignifit/wiki/Install) the toolbox. When you did so, you can fit psychometric functions as follows:
 
 Now get your data for each psychometric function in the form of a nx3 matrix (stimulus level | nCorrect | ntotal). When you are done it should look something like this:
 
