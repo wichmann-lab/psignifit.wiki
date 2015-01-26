@@ -18,16 +18,16 @@ Now get your data for each psychometric function in the form of a nx3 matrix (st
     0.0100,   90.0000,   90.0000];  
 
 Now you need a struct which allows you to change options for the fitting process. You may of course name it differently.  
-options             = struct;   % initialize as an empty struct
+    options             = struct;   % initialize as an empty struct
 
 Now you can set the different options with lines of the form [name].[field] as in the following lines:  
 
-options.sigmoidName = 'norm';   % choose a cumulative Gauss as the sigmoid  
-options.expType     = '2AFC';   % choose 2-AFC as the paradigm of the experiment  
+    options.sigmoidName = 'norm';   % choose a cumulative Gauss as the sigmoid  
+    options.expType     = '2AFC';   % choose 2-AFC as the paradigm of the experiment  
                                 % this sets the guessing rate to .5 and  
                                 % fits the rest of the parameters  
 
 With those ingredients a simple call to psignifit will fit your function: 
-res = psignifit(data,options);
+    res = psignifit(data,options);
 
 You can find a list of the [possible options](https://github.com/wichmann-lab/psignifit/wiki/the-options-struct) here in the wiki.
