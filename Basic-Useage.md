@@ -32,3 +32,17 @@ With those ingredients a simple call to psignifit will fit your function:
     res = psignifit(data,options);
 
 You can find a list of the [possible options](https://github.com/wichmann-lab/psignifit/wiki/the-options-struct) here in the wiki.
+
+res is now a struct which contains all information obtained from fitting your data. The fit and the confidence intervals are found in
+
+    res.Fit
+    res.conf_intervals
+
+This gives you the basic result of your fit. The five values reported are:
+1. the threshold
+2. the width (difference between the 95 and the .05 percent point of the unscaled sigmoid
+3. lambda, the upper asymptote/lapse rate
+4. gamma, the lower asymptote/guess rate
+5. sigma, scaling the extra variance introduced
+
+You can also do some basic plotting of the psychometric function and the posterior with the plotting functions.
