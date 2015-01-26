@@ -11,16 +11,20 @@ after it follow some explanation and allowed values
 This sets the type of sigmoid you fit to your data. 
 
 The dafault value 'norm' fits a cumulative gaussian to your data.  
-options.sigmoidName    = 'norm';
+    
+    options.sigmoidName    = 'norm';
 
 Another standard alternative is the logistic function.  
-options.sigmoidName    = 'logistic';
+    
+    options.sigmoidName    = 'logistic';
 
 For data on a logscale you may want to fit a log-normal distribution or a Weibull which you invoce with:  
-options.sigmoidName    = 'logn'; or options.sigmoidName    = 'weibull';
+
+    options.sigmoidName    = 'logn'; or options.sigmoidName    = 'weibull';
 
 We also included the gumbel and reversed gumbel functions for asymmetric psychometric functions. The gumbel has a longer lower tail the reversed gumbel a longer upper tail.  
-options.sigmoidName    = 'gumbel'; or options.sigmoidName    = 'rgumbel';
+
+    options.sigmoidName    = 'gumbel'; or options.sigmoidName    = 'rgumbel';
 
 ***
 
@@ -36,14 +40,17 @@ However this is usually obtained from options.sigmoidName.
 This sets which parameters you want to be free and which you fix and to which values, for standard experiment types.
 
 'YesNo', default sets all parameters free, which is suitable for a standard yes/no paradigm.  
-options.expType        = 'YesNo';
+
+    options.expType        = 'YesNo';
 
 '2AFC', fixes the lower asymptote to .5 and fits the rest, for 2 alternative forced choice experiments.  
-options.expType        = '2AFC';
+
+    options.expType        = '2AFC';
 
 'nAFC', fixes the lower asymptote to 1/n and fits the rest. For this type of experiment you MUST also provide options.expN the number of alternatives. As an example with 3 alternatives:  
-options.expType        = 'nAFC';  
-options.expN           = 3;
+
+    options.expType        = 'nAFC';  
+    options.expN           = 3;
 
 'equalAsymptote' sets the condition that upper and lower asymptote are equal, but may be variable.  
 options.expType        = 'equalAsymptote';
@@ -54,10 +61,12 @@ options.expType        = 'equalAsymptote';
 Which point estimate you want from the analysis.
 
 'MAP' The MAP estimator is the maximum a posteriori computed from the posterior.  
-options.estimateType   = 'MAP';
+
+    options.estimateType   = 'MAP';
 
 'mean' The posterior mean. In a Bayesian sence a more suitable estimate, the expected value of the Posterior.  
-options.estimateType   = 'mean';
+
+    options.estimateType   = 'mean';
 
 ***
 
@@ -68,7 +77,9 @@ This sets the number of grid points on each dimension in the final fitting (step
 
 You may change this if you need more accurate estimates on the sparsely sampled parameters.
 For example to get an more exact estimate on the lapse rate/upper asymptote plug in  
-options.stepN=[40,40,50,20,20];  
+
+    options.stepN=[40,40,50,20,20];  
+
 now the lapse rate is sampled at 50 places giving you a much more exact and smooth curve for comparisons.
 
 ***
@@ -77,7 +88,8 @@ now the lapse rate is sampled at 50 places giving you a much more exact and smoo
 The confidence level for the computed confidence intervals. This may be set to any number between 0 and 1 excluding.
 
 For example to get 99% confidence intervals try:  
-options.confP          = .99;
+
+    options.confP          = .99;
 
 ***
 
@@ -111,7 +123,8 @@ These options set how your data is pooled into blocks. Your data is only pooled 
 
 **options.instantPlot    = 0**  
 A boolean to control whether you immediately get 2 standard plots of your fit. Turn to 1 to see the effect.  
-options.instantPlot    = 1;
+
+    options.instantPlot    = 1;
 
 ***
 
@@ -119,7 +132,8 @@ options.instantPlot    = 1;
 In this field you may provide your own bounds for the parameters. This should be a 5x2 matrix of start and end of the range for the 5 parameters. (threshold,width,upper asymptote,lower asymptote,variance scale)
 
 For example this would set the borders to  
-options.borders= [ 1,2  ...   % threshold between 1 and 2  
+
+    options.borders= [ 1,2  ...   % threshold between 1 and 2  
                   .1,5  ...   % width between .1 and 5  
                  .05,.05...   % a fixed lapse rate of .05  
                   .5,.5 ...   % a fixed lower asymptote at .05  
@@ -132,7 +146,9 @@ NOTE: By this you artificially exclude all values out of this range. Only exclud
 **options.setBordersType = 0**  
 % The method to set the outer borders of the grid. You find it's use in
 % setBorders.m  
-options.setBordersType = 0;  
+
+    options.setBordersType = 0;  
+
 This is more or less legacy by now.
 
 ***
@@ -147,22 +163,28 @@ options.maxBorderValue = exp(-20);
 
 **options.moveBorders    = 1**  
 Toggles the movement of borders by moveBorders.m  Usually this is good to concentrate on the right area in the parameter space.  
-options.moveBorders    = 1;  
+
+    options.moveBorders    = 1;  
 
 If you set  
-options.moveBorders    = 0;  
+
+    options.moveBorders    = 0;  
+
 your posterior will always use the initial setting for the borders. This is usefull if you set options.borders by hand and do not want psignifit to move them after this.
 
 ***
 
 **options.dynamicGrid    = 0**
 Toggles the useage of a dynamic/adaptive grid. There was hope for a more exact estimate by this, but although the curves look smoother the confidence intervals were not more exact. Thus this is deactivated by default.  
-options.dynamicGrid    = 1;  
-options.dynamicGrid    = 0;  
+
+    options.dynamicGrid    = 1;  
+    options.dynamicGrid    = 0;  
 
 **options.GridSetEval    = 10000**  
 How many Likelihood evaluations are done per dimension to set the adaptive grid. Should be a relatively large number.  
-options.GridSetEval    = 10000;  
+
+    options.GridSetEval    = 10000;  
+
 Only used with dynamic grid,-> by default not at all
 
 **options.UniformWeight  = 0.5000**  
@@ -181,7 +203,8 @@ This changes how the width of a psychometric function is defined width= psi^(-1)
 where psi^(-1) is the inverse of the sigmoid function. widthalpha must be between 0 and .5 excluding
 
 Thus this would enable the useage of the interval from .1 to .9 as the width for example:
-options.widthalpha     = .1;
+
+    options.widthalpha     = .1;
 
 ***
 
