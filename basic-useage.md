@@ -28,6 +28,7 @@ Now you can set the different options with lines of the form [name].[field] as i
                                 % fits the rest of the parameters  
 
 With those ingredients a simple call to psignifit will fit your function: 
+    
     res = psignifit(data,options);
 
 You can find a list of the [possible options](https://github.com/wichmann-lab/psignifit/wiki/the-options-struct) here in the wiki.
