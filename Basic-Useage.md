@@ -42,8 +42,7 @@ res is now a struct which contains all information obtained from fitting your da
 This gives you the basic result of your fit. The five values reported are:
 
 1. the threshold
-
-2. the width (difference between the 95 and the .05 percent point of the unscaled sigmoid
+2. the width (difference between the 95 and the 5 percent point of the unscaled sigmoid)
 
 3. lambda, the upper asymptote/lapse rate
 
