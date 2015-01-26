@@ -43,11 +43,8 @@ This gives you the basic result of your fit. The five values reported are:
 
 1. the threshold
 2. the width (difference between the 95 and the 5 percent point of the unscaled sigmoid)
-
 3. lambda, the upper asymptote/lapse rate
-
 4. gamma, the lower asymptote/guess rate
-
 5. sigma, scaling the extra variance introduced
 
 You can also do some basic plotting of the psychometric function and the posterior with the plotting functions.
