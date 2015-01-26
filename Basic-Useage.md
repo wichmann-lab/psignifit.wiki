@@ -18,6 +18,7 @@ Now get your data for each psychometric function in the form of a nx3 matrix (st
     0.0100,   90.0000,   90.0000];  
 
 Now you need a struct which allows you to change options for the fitting process. You may of course name it differently.  
+    
     options             = struct;   % initialize as an empty struct
 
 Now you can set the different options with lines of the form [name].[field] as in the following lines:  
