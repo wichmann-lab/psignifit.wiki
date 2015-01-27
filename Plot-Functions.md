@@ -8,20 +8,20 @@ This funciton plots the fitted psychometric function with the measured data. It 
 The following fields of the plotOptions struct may be provided (the value gives the standard value):
 
     plotOptions.dataColor      = [0,105/255,170/255];  % color of the datapoints
-    plotOptions.plotData       = 1;                    % Shall the data be plotted at all?
-    plotOptions.lineColor      = [0,0,0];              % Color of the psychometric function
-    plotOptions.lineWidth      = 2;                    % Thikness of the psychometric function
-    plotOptions.xLabel         = 'Stimulus Level';     % X-Axis label
-    plotOptions.yLabel         = 'Percent Correct';    % Y-Axis label
-    plotOptions.labelSize      = 15;                   % Font size for labels
-    plotOptions.fontSize       = 10;                   % Tick Font size
-    plotOptions.fontName       = 'Helvetica';          % Font type
-    plotOptions.tufteAxis      = false;                % use customly drawn axis 
-    plotOptions.plotPar        = true;                 % plot indications of threshold and asymptotes
-    plotOptions.aspectRatio    = false;                % sets the aspect ratio to a golden ratio
-    plotOptions.extrapolLength = .2;                   % how far to extrapolate from the data
-                                                       % (in proportion of the datarange) 
-    plotOptions.CIthresh       = false;                % plot a confidence interval around the threshold
+    plotOptions.plotData       = 1;                % Shall the data be plotted at all?
+    plotOptions.lineColor      = [0,0,0];          % Color of the psychometric function
+    plotOptions.lineWidth      = 2;                % Thikness of the psychometric function
+    plotOptions.xLabel         = 'Stimulus Level'; % X-Axis label
+    plotOptions.yLabel         = 'Percent Correct';% Y-Axis label
+    plotOptions.labelSize      = 15;               % Font size for labels
+    plotOptions.fontSize       = 10;               % Tick Font size
+    plotOptions.fontName       = 'Helvetica';      % Font type
+    plotOptions.tufteAxis      = false;            % use customly drawn axis 
+    plotOptions.plotPar        = true;             % plot indications of threshold and asymptotes
+    plotOptions.aspectRatio    = false;            % sets the aspect ratio to a golden ratio
+    plotOptions.extrapolLength = .2;               % how far to extrapolate from the data
+                                                   % (in proportion of the datarange) 
+    plotOptions.CIthresh       = false;            % plot a confidence interval at threshold
 
 ## plotMarginal
 This function plots the marginal posterior density for a single parameter. As input it requires a results struct, the parameter to plot and optionally a handle to an axis to plot in and an options struct. (As usual 1 = threshold, 2 = width, 3 = lambda, 4 = gamma, 5 = sigma)
@@ -32,16 +32,16 @@ The gray shadow corresponds to the chosen confidence interval and the black line
 
 In the options struct you may set the following options again with their respective default values assigned to change the behaviour of the plot:
 
-    plotOptions.lineColor      = [0,105/255,170/255];      % color of the density
-    plotOptions.lineWidth      = 2;                        % width of the plotline
-    plotOptions.xLabel         = [parameter name];         % X-Axis label
-    plotOptions.yLabel         = 'Marginal Density';       % Y-Axis label
-    plotOptions.labelSize      = 15;                       % Font size for the label
-    plotOptions.tufteAxis      = false;                    % custom axis drawing enabled
-    plotOptions.prior          = true;                     % include the prior as a dashed weak line
-    plotOptions.priorColor     = [.7,.7,.7];               % color of the prior distibution
-    plotOptions.CIpatch        = true;                     % draw the patch for the confidence interval
-    plotOptions.plotPE         = true;                     % plot the point estimate?
+    plotOptions.lineColor      = [0,105/255,170/255]; % color of the density
+    plotOptions.lineWidth      = 2;                   % width of the plotline
+    plotOptions.xLabel         = [parameter name];    % X-Axis label
+    plotOptions.yLabel         = 'Marginal Density';  % Y-Axis label
+    plotOptions.labelSize      = 15;                  % Font size for the label
+    plotOptions.tufteAxis      = false;               % custom axis drawing enabled
+    plotOptions.prior          = true;                % include the prior as a dashed weak line
+    plotOptions.priorColor     = [.7,.7,.7];          % color of the prior distibution
+    plotOptions.CIpatch        = true;                % draw the patch for the confidence interval
+    plotOptions.plotPE         = true;                % plot the point estimate?
 
 
 ## plot2D
