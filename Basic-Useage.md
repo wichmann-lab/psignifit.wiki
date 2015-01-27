@@ -24,7 +24,7 @@ Now you need a struct which allows you to change options for the fitting process
 Now you can set the different options with lines of the form [name].[field] as in the following lines:  
 
     options.sigmoidName = 'norm';   % choose a cumulative Gauss as the sigmoid  
-    options.expType     = '2AFC';   % choose 2-AFC as the paradigm of the experiment  
+    options.expType     = '2AFC';   % choose 2-AFC as the experiment type  
                                 % this sets the guessing rate to .5 and  
                                 % fits the rest of the parameters  
 
