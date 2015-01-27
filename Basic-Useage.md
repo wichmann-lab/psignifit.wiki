@@ -50,4 +50,4 @@ This gives you the basic result of your fit. The five values reported are:
 4. gamma, the lower asymptote/guess rate
 5. sigma, scaling the extra variance introduced
 
-You can also do some basic plotting of the psychometric function and the posterior with the plotting functions.
+You can also do some basic plotting of the psychometric function and the posterior with the [plotting functions](https://github.com/wichmann-lab/psignifit/wiki/Plot-Functions).
