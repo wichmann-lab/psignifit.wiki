@@ -53,7 +53,7 @@ This plots 2 dimensional posterior marginals. As input this function expects the
 
 As options the following fields in plotOptions can be set: 
 
-    plotOptions.h              = gca;          % axes handle to plot in
+    plotOptions.h         = gca;               % axes handle to plot in
     plotOptions.colorMap  = getColormap;       % A colormap for the posterior
     plotOptions.labelSize = 15;                % FontSize for the labels
     plotOptions.fontSize  = 10;                % FontSize for the ticks
