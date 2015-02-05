@@ -33,14 +33,14 @@ The other two options for expType are 'YesNo' which enables a free upper and low
 
 With those ingredients a simple call to psignifit will fit your function: 
     
-    res = psignifit(data,options);
+    result = psignifit(data,options);
 
 You can find a list of the [possible options](https://github.com/wichmann-lab/psignifit/wiki/the-options-struct) here in the wiki.
 
 res is now a struct which contains all information obtained from fitting your data. The fit and the confidence intervals are found in
 
-    res.Fit
-    res.conf_intervals
+    result.Fit
+    result.conf_intervals
 
 This gives you the basic result of your fit. The five values reported are:
 
