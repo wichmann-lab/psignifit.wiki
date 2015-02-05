@@ -20,11 +20,13 @@ Another standard alternative is the logistic function.
 
 For data on a logscale you may want to fit a log-normal distribution or a Weibull which you invoce with:  
 
-    options.sigmoidName    = 'logn'; or options.sigmoidName    = 'weibull';
+    options.sigmoidName    = 'logn'; 
+    options.sigmoidName    = 'weibull';
 
 We also included the gumbel and reversed gumbel functions for asymmetric psychometric functions. The gumbel has a longer lower tail the reversed gumbel a longer upper tail.  
 
-    options.sigmoidName    = 'gumbel'; or options.sigmoidName    = 'rgumbel';
+    options.sigmoidName    = 'gumbel';
+    options.sigmoidName    = 'rgumbel';
 
 ***
 
