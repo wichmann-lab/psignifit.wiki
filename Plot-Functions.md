@@ -3,7 +3,7 @@ Here the basic plot functions which come with the toolbox are explained. Most of
 ## plotPsych ##
 This funciton plots the fitted psychometric function with the measured data. It takes the result struct you want to plot, an optional handle to the axis to plot in and an struct with plotting options as input.
 
-    plotPsych(res,plotOptions)
+    plotPsych(result,plotOptions)
 
 The following fields of the plotOptions struct may be provided (the value gives the standard value):
 
@@ -63,7 +63,7 @@ As options the following fields in plotOptions can be set:
 ## plotBayes
 This function is a tool to look at the posterior density of the parameter. It plots a grid of all 2 paramter combinations of marginals. By klicking on them you can enlarge and shrink them again. If a parameter is fixed in the analysis you will see a 1 dimensional plot in the overview and the enlarging will give you the one dimensional marginal plot.
 
-    plotBayes(res)
+    plotBayes(result)
 
 You may provide an additional plotOptions struct, but it does not provide much options.
 
@@ -71,4 +71,4 @@ You may provide an additional plotOptions struct, but it does not provide much o
 ## plotPrior
 As a tool this function plots the actually used priors of the provided result struct.
 
-    plotPrior(res)
+    plotPrior(result)
