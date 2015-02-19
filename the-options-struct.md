@@ -59,7 +59,7 @@ options.expType        = 'equalAsymptote';
 
 ***
 
-**options.estimateType   = 'mean'**  
+**options.estimateType   = 'MAP'**  
 Which point estimate you want from the analysis.
 
 'MAP' The MAP estimator is the maximum a posteriori computed from the posterior.  
@@ -104,7 +104,7 @@ this sets how the confidence intervals are computed in getConfRegion.m possible 
 
 ***
 
-**options.betaPrior      = 20**
+**options.betaPrior      = 10**
 This sets the strength of the Prior in favor of a binomial observer. Larger values correspond to a stronger prior. We choose this value after a rather large number of simulations. Refer to the paper to learn more about this.
 
 ***
@@ -115,9 +115,9 @@ have multiple graphic cards in your computer.
 
 ***
 
-**options.nblocks        = 30;**  
-**options.poolMaxGap     = 1;**  
-**options.poolMaxLength  = 20;**      
+**options.nblocks        = 35;**  
+**options.poolMaxGap     = inf;**  
+**options.poolMaxLength  = inf;**      
 **options.poolxTol       = 0;**          
 These options set how your data is pooled into blocks. Your data is only pooled if your data Matrix has more than nblocks lines. Then we pool together a maximum of poolMaxLength trials, which are separated by a maximum of 1 trial of other stimulus levels. If you want you may specify a tolerance in stimulus level to pool trials, but by default we only pool trials with exactly the same number of trials.
 
