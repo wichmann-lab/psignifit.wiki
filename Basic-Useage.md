@@ -28,7 +28,7 @@ Now you can set the different options with lines of the form [name].[field] as i
                                 % this sets the guessing rate to .5 and  
                                 % fits the rest of the parameters  
 
-The other two options for expType are 'YesNo' which enables a free upper and lower Asymptote and 'equalAsymptote', which assumes that the upper and the lower asymptote are equal.
+The other two options for expType are 'YesNo' which enables a free upper and lower Asymptote and 'equalAsymptote', which assumes that the upper and the lower asymptote are equal. You find a more detailed description of the types [here](https://github.com/wichmann-lab/psignifit/wiki/Experiment-Types).
 
 
 With those ingredients a simple call to psignifit will fit your function: 
