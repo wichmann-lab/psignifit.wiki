@@ -1,4 +1,4 @@
-If you want to fix parameters in your fit you can do so by setting the fixedPars of the options struct. This is a vector with 5 entries for the five parameters in usual order (threshold, widht, lapse, guess and sigma(overdispersion)). Enter a NaN for unfixed parameters and a number for parameters you want to fix. 
+If you want to fix parameters in your fit you can do so by setting the fixedPars of the options struct. This is a vector with 5 entries for the five parameters in usual order (threshold, width, lapse, guess and sigma(overdispersion)). Enter a NaN for unfixed parameters and a number for parameters you want to fix. 
 
 For example 
 
