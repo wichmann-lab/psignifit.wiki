@@ -1,4 +1,3 @@
-# list of options fields
 Here we list all fields of the option struct in the format
 
 **options.[field]        = default Value**
