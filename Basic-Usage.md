@@ -51,3 +51,12 @@ This gives you the basic result of your fit. The five values reported are:
 5. eta, scaling the extra variance introduced
 
 You can also do some basic plotting of the psychometric function and the posterior with the [plotting functions](https://github.com/wichmann-lab/psignifit/wiki/Plot-Functions).
+
+For example running 
+
+    plotPsych(result)
+
+should plot the psychometric function we fit in this first introduction:
+
+[[images/demo_001_1.png]]
+
