@@ -4,7 +4,10 @@ To install psignifit go to https://github.com/wichmann-lab/psignifit and click o
 
 This should work on Linux, MAC and Windows equally well.
 
+If you "installed" this way and you want to update your psignifit, simply download again and replace the folder.
+
 ### using Git to be kept up to date
+Instructions on how to install git can be found [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 If you have git installed you can also use this to get the newest version and to keep yourself up to date:
 
