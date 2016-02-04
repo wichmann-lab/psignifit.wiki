@@ -2,7 +2,7 @@ The content of this page also come as _demo_004.m_ with the toolbox. There you c
 
 Priors give you effective control over which parameters of the psychometric function are considered for fitting and all confidence statements. There is no way to do Bayesian statistics without a prior.
 
-### Staying with the standard
+### Staying With the Standard
 First: let's have a look what psignifit does if you do not specify a prior explicitly:
 Then psignifit chooses a prior which assumes that you sampled the whole psychometric function. Specifically it assumes that the _threshold_ is within the range of  the data and with decreasing probability up to half the range above or below the measured data. For the _width_ we assume that it is somewhere between two times the minimal distance of two measured stimulus levels, and the range of the data or with decreasing probability up two 3 times the range of the data.
 
@@ -37,7 +37,7 @@ You should check that the assumptions we make for the heuristic to work are actu
 3. Your posterior concentrates on an area for which the prior was constant.
 
 
-## adjusting the realistic range
+## Adjusting the Realistic Range
 There are situations for which the assumptions for our standard prior do not hold. For example when adaptive methods are used or you fit incomplete datasets. To fit these correctly psignifit allows you to set the realistic range for the threshold the range of data you would measure in a constant stimulus design manually. In this part we show how to do this.
 
 For example consider the following dataset, which is a simulation of a 3-down-1-up staircase procedure with 50 trials on a yes-no experiment. This method samples considerably above threshold. In this case the true threshold and width were 1. Thus the assumption that we know that the threshold is in the range of the data is clearly violated. 
@@ -114,7 +114,7 @@ Finally we can also have a look on the new fitted psychometric function, to see 
 
 [[images/demo_004_6.png]]
 
-### The prior on the beta-binomial variance---adjusting how conservative to be
+### The Prior on the Beta-Binomial Variance---Adjusting How Conservative to Be
 With the [beta-binomial model](https://github.com/wichmann-lab/psignifit/wiki/Beta-Binomial-Model) we have an additional parameter _eta_, which represents how stationary the observer was. The prior on this parameter can be adjusted with a single parameter of psignifit:
 
     options.betaPrior
@@ -200,7 +200,7 @@ They also do not change dramatically, but they are smaller for the 200 prior tha
 
 Our recommendation based on the simulations is to keep the 10 prior. If you have questions contact us.
 
-### passing custom priors
+### Passing Custom Priors
 This part explains how to use custom priors, when you do not want to use our standard set, or it is wrong even for a corrected stimulus range. To do this you should know what you are doing, and everything is on your own risk.
 
 As an example we will fix the prior on lambda the lapse rate parameter of the psychometric funtion to a constant between 0 and .1 and zero elsewhere as it was done in the psignifit 2 toolbox.
