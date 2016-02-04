@@ -1,4 +1,4 @@
-## obtaining threshold values 
+## Obtaining Threshold Values 
 For comparison to other estimation techniques we provide functions to calculate thresholds at any given percent correct. 
 
 The first function is _getThreshold(res, pCorrect, unscaled)_. It calculates the threshold of the function fit in res for _pCorrect_ proportion correct. _Unscaled_ toggles, whether you refer to the _pCorrect_ obtained in the experiment (default), or to the percent correct on the original function unscaled by guessing and lapse rate.
@@ -20,7 +20,7 @@ The function also computes worst case credible intervals for the threshold:
 
 The credible intervals are for the confidence levels given for your function fit. The credible intervals calculated by this function are conservative, when you move far away from the original threshold, as we simply assume the worst case for all other parameters instead of averaging over the values correctly.
 
-## Obtaining slope values
+## Obtaining Slope Values
 We also provide two functions to calculate the slope of the psychometric function from the fits. These functions provide no credible intervals.
 
     getSlope(res,stimLevel)
