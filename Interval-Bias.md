@@ -1,4 +1,4 @@
-For 2AFC experiments it makes sense to check whether the observers are biased, i.e. whether they treat the two alternative answers differently. To facilitate such checks we provide a function biasAna(data1,data2,options), which we demonstrate on this page. This explanation can also be found in demo_006 where we include the datasets to run the code.
+For 2AFC experiments it makes sense to check whether the observers are biased, i.e. whether they treat the two alternative answers differently. To facilitate such checks we provide a function _biasAna(data1,data2,options)_, which we demonstrate on this page. This explanation can also be found in demo_006 where we include the datasets to run the code.
 
 In the background this function calculates fits with changed priors on the guessing and lapse rate, to leave the guessing rate free with only a weak prior (_beta_(2,2)) to be near 0.5. To allow this in the fitting we have to constrain the lapse rate to the range [0,0.1] leaving the range [0,0.9] for the guessing rate.
 
