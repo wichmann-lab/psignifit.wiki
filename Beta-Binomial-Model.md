@@ -25,7 +25,7 @@ In practice the effect of the beta-binomial model can be seen in two places:
 1. The psychometric function now has a 5th parameter, _eta_. _Eta_ measures how strongly the data is overdispersed. 
 2. The credible intervals for all other parameters are slightly wider than with the binomial model and become wider if the data show higher variance.
 
-How strongly these effects are visible in the results depends mainly on our prior on **eta**, i.e. how strongly we believe the data could be overdispersed. For standard purposes we chose a compromise prior, which yields reasonable coverage of the credible intervals for overdispersed data, but is not too conservative if there is no overdispersion. 
+How strongly these effects are visible in the results depends mainly on our prior on _eta_, i.e. how strongly we believe the data could be overdispersed. For standard purposes we chose a compromise prior, which yields reasonable coverage of the credible intervals for overdispersed data, but is not too conservative if there is no overdispersion. 
 
 For details on this prior refer to S.5. in the supplementary material of our article. Especially if you plan to change this prior.
 
