@@ -14,11 +14,11 @@ A use case for the unscaled case might be to find the threshold for the middle o
 
 , which is exactly the definition of the threshold we use in the fitting.
 
-The function also computes worst case credible intervals for the threshold. 
+The function also computes worst case credible intervals for the threshold: 
 
     [threshold,CI] = getThreshold(res,0.5,1)
 
-The credible intervals are for the confidence levels given for your function fit.  The credible intervals calculated by this function are very conservative, when you move far away from the original threshold, as we simply assume the worst case for all other parameters instead of averaging over the values correctly.
+The credible intervals are for the confidence levels given for your function fit. The credible intervals calculated by this function are conservative, when you move far away from the original threshold, as we simply assume the worst case for all other parameters instead of averaging over the values correctly.
 
 ## Obtaining slope values
 We also provide two functions to calculate the slope of the psychometric function from the fits. These functions provide no credible intervals.
