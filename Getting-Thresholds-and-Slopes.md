@@ -1,7 +1,7 @@
 ## obtaining threshold values 
 For comparison to other estimation techniques we provide functions to calculate thresholds at any given percent correct. 
 
-The first function is _getThreshold_**(result, pCorrect, unscaled)**. It calculates the threshold of the function fit in result with **pCorrect** proportion correct. **Unscaled** toggles, whether you refer to the **pCorrect** obtained in the experiment (default), or to the percent correct on the original function unscaled by guessing and lapse rate.
+The first function is _getThreshold(result, pCorrect, unscaled)_. It calculates the threshold of the function fit in result with **pCorrect** proportion correct. _Unscaled** toggles, whether you refer to the _pCorrect_ obtained in the experiment (default), or to the percent correct on the original function unscaled by guessing and lapse rate.
 
 For example: This call will find the value at which our function reaches 90% correct:
     
@@ -33,13 +33,19 @@ For example:
 
 will yield the slope at 0.006.
 
-getSlopePC(res,pCorrect,unscaled), will calculate the slope at a given percent correct.
+***
+
+    getSlopePC(res,pCorrect,unscaled)
+
+will calculate the slope at a given percent correct.
 
 For example: 
 
     getSlopePC(res,0.6)
 
 will yield the slope at the value where the psychometric function reaches 60% correct.
+
+***
 
 As for the _getThreshold_ function, the unscaled option allows you to specify the percent correct on the unscaled sigmoid instead. 
 
