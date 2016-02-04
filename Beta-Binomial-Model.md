@@ -12,7 +12,7 @@ To use the beta-binomial model, we re-parametrized the beta distribution such th
     Expected Value = psychometric function value p
     Variance = eta * p (1-p)
 
-, i.e. the mean of the beta-distribution is the value of the psychometric function and the variance is scaled by an additional parameter eta. Eta is always between 0, for which the model equals the binomial model, and 1, indicating maximal overdispersion.
+, i.e. the mean of the beta-distribution is the value of the psychometric function and the variance is scaled by an additional parameter _eta_. _Eta_ is always between 0, for which the model equals the binomial model, and 1, indicating maximal overdispersion.
 
 The beta-binomial induces two changes:
 
@@ -22,7 +22,7 @@ The beta-binomial induces two changes:
 ### Practice & Interpretation
 In practice the effect of the beta-binomial model can be seen in two places:
 
-1. The psychometric function now has a 5th parameter, **eta**. **Eta** measures how strongly the data is overdispersed. 
+1. The psychometric function now has a 5th parameter, _eta_. _Eta_ measures how strongly the data is overdispersed. 
 2. The credible intervals for all other parameters are slightly wider than with the binomial model and become wider if the data show higher variance.
 
 How strongly these effects are visible in the results depends mainly on our prior on **eta**, i.e. how strongly we believe the data could be overdispersed. For standard purposes we chose a compromise prior, which yields reasonable coverage of the credible intervals for overdispersed data, but is not too conservative if there is no overdispersion. 
