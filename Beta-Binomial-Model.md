@@ -27,7 +27,7 @@ In practice the effect of the beta-binomial model can be seen in two places:
 
 How strongly these effects are visible in the results depends mainly on our prior on _eta_, i.e. how strongly we believe the data could be overdispersed. For standard purposes we chose a compromise prior, which yields reasonable coverage of the credible intervals for overdispersed data, but is not too conservative if there is no overdispersion. 
 
-For details on this prior refer to S.5. in the supplementary material of our article. Especially if you plan to change this prior.
+For details on this prior refer to S.5. in the supplementary material of our article. Especially if you plan to change this prior. Information on how to change it can be found on the [Priors page](https://github.com/wichmann-lab/psignifit/wiki/Priors)
 
 ### Blocking
 As the beta-binomial model increases the variance by coupling the trials in one _block_, it becomes important which trials are blocked together. Thus we want to mention some observations and recommendations on blocking here, which are discussed more thoroughly in the paper:
