@@ -94,12 +94,21 @@ For example to get 99% confidence intervals try:
 
 ***
 
-**options.CImethod       ='stripes'**  
+**options.CImethod       ='percentiles'**  
 this sets how the confidence intervals are computed in getConfRegion.m possible variants are:  
        'project' -> project the confidence region on each axis  
        'stripes' -> find a threshold with (1-alpha) above it  
    'percentiles' -> find alpha/2 and 1-alpha/2 percentiles  
                     (alpha = 1-confP)  
+
+***
+
+**options.threshPC       = .5**  
+Which percent correct correspond to the threshold? Given in Percent correct on the unscaled sigmoid (reaching from 0 to 1):
+
+For example to define the threshold as 90% correct try:  
+
+    options.threshPC       = .9;
 
 ***
 
