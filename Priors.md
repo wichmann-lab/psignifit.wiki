@@ -115,7 +115,7 @@ Finally we can also have a look on the new fitted psychometric function, to see 
 [[images/demo_004_6.png]]
 
 ### The prior on the beta-binomial variance---adjusting how conservative to be
-With the [beta-binomial model](https://github.com/wichmann-lab/psignifit/wiki/Beta-Binomial-Model) we have an additional parameter 'eta', which represents how stationary the observer was. The prior on this parameter can be adjusted with a single parameter of psignifit:
+With the [beta-binomial model](https://github.com/wichmann-lab/psignifit/wiki/Beta-Binomial-Model) we have an additional parameter _eta_, which represents how stationary the observer was. The prior on this parameter can be adjusted with a single parameter of psignifit:
 
     options.betaPrior
 
