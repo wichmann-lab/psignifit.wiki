@@ -93,6 +93,12 @@ For example to get 99% confidence intervals try:
 
     options.confP          = .99;
 
+You may specify a vector as well. If you do, the _conf_intervals_ in the result will be a 5x2xN array containing the values for the different confidence levels in the 3rd dimension. 
+
+    options.confP = [.95,.9,.68,.5];
+
+will return 4 confidence intervals for each parameter for example.
+
 ***
 
 **options.CImethod       ='percentiles'**  
