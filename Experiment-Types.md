@@ -1,7 +1,7 @@
 
 Depending on the experimental conditions, different a priori knowledge about the psychometric function and especially about the asymptotes exists. In Psignifit, this is handled by an option called experiment Type. There are 3 different types available: 
 
-### nAFC experiments ###
+### nAFC Experiments ###
 The first is meant for n-alternative-forced-choice experiments, i. e. for experiments for which n alternatives are given, an answer is enforced and exactly one alternative is right. You can choose it with the following options:
 
     options.expType        = 'nAFC';
