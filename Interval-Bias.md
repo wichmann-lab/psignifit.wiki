@@ -10,7 +10,7 @@ We start with the first pair of data:
 
     biasAna(data11,data12,options)
 
-This command will open a figure, which constains plots for the first dataset alone (red), for the second dataset alone (blue) and for the combined dataset (black):
+This command will open a figure, which contains plots for the first dataset alone (red), for the second dataset alone (blue) and for the combined dataset (black):
 
 [[images/demo_006_2.png]]
 
@@ -28,7 +28,7 @@ In this case there seems to be very strong "finger bias", i.e. the observer is m
 
 This bias can be seen directly in the fitted psychometric functions, but also in the marginal distributions. These show that the guessing rate _gamma_ is very different for the two passed datasets, while the other parameters are still consistent.
 
-As this kind of bias leads to relatively undisturbed inference for threshold and width, the estimates from the original function might still be usable.
+As this kind of bias leads to relatively undisturbed inference for _threshold_ and _width_, the estimates from the original function might still be usable.
 
 Now we have a look at our third splitting:
 
@@ -38,11 +38,11 @@ Now we have a look at our third splitting:
 
 In this case the guessing rate does not seem to differ between intervals, but the psychometric functions are shifted, i.e. the task was easier in one than in the other case. 
 
-This can be observed in the plotted functions again or by observing that the posterior clearly favours different thresholds for the two parts of the data. 
+This can be observed in the plotted functions again or by observing that the posterior clearly favours different _thresholds_ for the two parts of the data. 
 
-If this type of bias occurs one should be careful in interpreting the results, as it seems that the two allegedly equal variants of the experiment would not yield equal results. Also the width estimate of the combined function will not be the width of the two functions in the two intervals, contaminating this measure as well.
+If this type of bias occurs one should be careful in interpreting the results, as it seems that the two allegedly equal parts of the experiment would not yield equal results. Also the _width_ estimate of the combined function will not be the _width_ of the two functions in the two intervals, contaminating this measure as well.
 
-## summary
+## Summary
 Use these plots to find if the psychometric functions for the two alternatives in 2AFC differ. This should allow you to find the relatively harmless biases in the guessing of observers and the much more harmful biases in true performance. 
 
 This is especially important as all biases we demonstrated here cannot be detected by looking at the combined psychometric function only. The combined function is the same for all three examples shown here!
