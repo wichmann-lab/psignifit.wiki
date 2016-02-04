@@ -87,7 +87,7 @@ You can see how the prior influences the result by looking at the marginal plot 
 
 note that the dashed grey line, which marks the prior, decreases in a range with  posterior probability. This shows that the prior has an influence on the outcome. 
 
-To "heal" this psignifit allows you to pass another range, for which you believe in the assumptions of our prior. The prior will be set as for the true data range, but for the provided range. For our example dataset we might give a generous range and assume the possible range is .5 to 1.5 
+To "heal" this psignifit allows you to pass another range, for which you believe in the assumptions of our prior. The prior will be set as for the true data range, but for the provided range. For our example dataset we might give a generous range and assume the possible range is .5 to 1.5:
 
     options.stimulusRange =[.5,1.5];
     resRange = psignifit(data,options);
@@ -98,7 +98,7 @@ We can now have a look how the prior changed:
 
 [[images/demo_004_4.png]]
 
-By having a look at the marginal plot we can see that there is no area where the prior dominates the posterior anymore. Thus our result for the threshold is now dominated by the data. Note also that the credible interval now extends considerably further down as well.
+By having a look at the marginal plot we can see that there is no area where the prior dominates the posterior any more. Thus our result for the threshold is now dominated by the data. Note also that the credible interval now extends considerably further down as well.
 
     figure;
     plotMarginal(resRange,1);
@@ -114,15 +114,14 @@ Finally we can also have a look on the new fitted psychometric function, to see 
 
 [[images/demo_004_6.png]]
 
-### The prior on the betabinomial variance---adjusting how conservative to be
-With the betabinomial model we have an additional parameter which represents how stationary the observer was. The prior on this parameter can be adjusted with a single parameter of psignifit:
+### The prior on the beta-binomial variance---adjusting how conservative to be
+With the [beta-binomial model](https://github.com/wichmann-lab/psignifit/wiki/Beta-Binomial-Model) we have an additional parameter 'eta', which represents how stationary the observer was. The prior on this parameter can be adjusted with a single parameter of psignifit:
 
     options.betaPrior
 
 Larger values for this parameter represent a stronger prior, e.g. stronger believe in a stationary observer. Smaller values represent a more conservative inference, giving nonstationary observers a higher prior probability.
 
-1 represents a flat prior, e.g. maximally conservative inference. Our default is 10, which fitted our simulations well, around several hundred the analysis becomes very similar to the binomial analysis to which the analysis converges when options.betaPrior goes to infinity. This will barely influence the point estimate you find for your
-psychometric function. It's main effect is on the confidence intervals which will grow or shrink.
+_options.betaPrior = 1_ represents a flat prior, e.g. maximally conservative inference. Our default is 10, which fitted our simulations well and around several hundred the analysis becomes very similar to the binomial analysis. This will barely influence the point estimate you find for your psychometric function. It's main effect is on the confidence intervals which will grow or shrink.
 
 For example we will fit the data from above once much more conservative, once more progressively:
 
