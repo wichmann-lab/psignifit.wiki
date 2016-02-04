@@ -26,7 +26,7 @@ Next, we check our second split of data:
 
 In this case there seems to be very strong "finger bias", i.e. the observer is much better at guessing in one than in the other part of the data. This can happen, when observer do not guess the two intervals with equal probability. 
 
-This bias can be seen directly in the fitted psychometric functions, but also in the marginal distributions. These show that the guessing rate **gamma** is very different for the two passed datasets, while the other parameters are still consistent.
+This bias can be seen directly in the fitted psychometric functions, but also in the marginal distributions. These show that the guessing rate _gamma_ is very different for the two passed datasets, while the other parameters are still consistent.
 
 As this kind of bias leads to relatively undisturbed inference for threshold and width, the estimates from the original function might still be usable.
 
