@@ -1,10 +1,10 @@
 For 2AFC experiments it makes sense to check whether the observers are biased, i.e. whether they treat the two alternative answers differently. To facilitate such checks we provide a function biasAna(data1,data2,options), which we demonstrate on this page. This explanation can also be found in demo_006 where we include the datasets to run the code.
 
-In the background this function calculates fits with changed priors on the guessing and lapse rate, to leave the guessing rate free with only a weak prior (beta(2,2)) to be near 0.5. To allow this in the fitting we have to constrain the lapse rate to the range [0,0.1] leaving the range [0,0.9] for the guessing rate.
+In the background this function calculates fits with changed priors on the guessing and lapse rate, to leave the guessing rate free with only a weak prior (_beta_(2,2)) to be near 0.5. To allow this in the fitting we have to constrain the lapse rate to the range [0,0.1] leaving the range [0,0.9] for the guessing rate.
 
-To use the function we first have to separate our dataset to produce two separate datasets for the two alternatives (i.e. for signal in first interval vs. signal in second interval; signal left vs signal right, etc.)
+To use the function we first have to separate our dataset to produce two separate datasets for the two alternatives (i.e. for signal in first interval vs. signal in second interval; signal left vs. signal right, etc.)
 
-For demonstration purposes we produced different pairs of datasets, which combine to our standard test dataset (see Basic Useage). In the demo data11 and data12, data21 and data22, and data31 and data32 are a pair each. Then we can check whether our different pairs show biased behaviour:
+For demonstration purposes we produced different pairs of datasets, which combine to our standard test dataset (see [Basic Usage](https://github.com/wichmann-lab/psignifit/wiki/Basic-Usage)). In the demo _data11_ and _data12_, _data21_ and _data22_, and _data31_ and _data32_ are a pair each. Then we can check whether our different pairs show biased behaviour:
 
 We start with the first pair of data:
 
@@ -26,7 +26,7 @@ Next, we check our second split of data:
 
 In this case there seems to be very strong "finger bias", i.e. the observer is much better at guessing in one than in the other part of the data. This can happen, when observer do not guess the two intervals with equal probability. 
 
-This bias can be seen directly in the fitted psychometric functions, but also in the marginal distributions, which show that the guessing rate gamma is very different for the two passed datasets, but the other parameters are still consistent.
+This bias can be seen directly in the fitted psychometric functions, but also in the marginal distributions. These show that the guessing rate **gamma** is very different for the two passed datasets, while the other parameters are still consistent.
 
 As this kind of bias leads to relatively undisturbed inference for threshold and width, the estimates from the original function might still be usable.
 
@@ -45,4 +45,6 @@ If this type of bias occurs one should be careful in interpreting the results, a
 ## summary
 Use these plots to find if the psychometric functions for the two alternatives in 2AFC differ. This should allow you to find the relatively harmless biases in the guessing of observers and the much more harmful biases in true performance. 
 
-This is especially important as all biases we demonstrated here cannot be detected by looking at the combined psychometric function only. In real datsets the biases we demonstrated can be combined. Nonetheless the plots of the marginals should allow a separation of the different biases.
+This is especially important as all biases we demonstrated here cannot be detected by looking at the combined psychometric function only. The combined function is the same for all three examples shown here!
+
+In real datasets the biases we demonstrated can be combined. Nonetheless the plots of the marginals should allow a separation of the different biases.
