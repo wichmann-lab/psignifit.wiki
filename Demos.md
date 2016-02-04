@@ -26,4 +26,4 @@ The corresponding entry in this Wiki is ["Plot Functions"](https://github.com/wi
 ### demo_006
 Demo_006 demonstrates the use of some of our convenience functions. 
 
-This demo contains ["Getting Thresholds and Slopes"](https://github.com/wichmann-lab/psignifit/wiki/Getting-Thresholds-and-Slopes), ["How to Detect Interval Biases"](https://github.com/wichmann-lab/psignifit/wiki/Interval-Bias), "How to investigate the Modelfit" and How the "Quick and Dirty Mode" works and differs from the proper fitting procedure.
+This demo contains ["Getting Thresholds and Slopes"](https://github.com/wichmann-lab/psignifit/wiki/Getting-Thresholds-and-Slopes), ["How to Detect Interval Biases"](https://github.com/wichmann-lab/psignifit/wiki/Interval-Bias), "How to investigate the model-fit" and How the "quick and dirty mode" works and differs from the proper fitting procedure.
