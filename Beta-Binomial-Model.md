@@ -38,4 +38,4 @@ As the beta-binomial model increases the variance by coupling the trials in one 
 
 Thus our recommendation is to block all trials at a given stimulus level, unless they were collected separately or under different conditions.
 
-If you want to automatically pool trials, have a look at the automatic [pooling](https://github.com/wichmann-lab/psignifit/wiki/Pooling) utility of psignifit.
+If you want to automatically pool trials, have a look at the automatic [pooling](https://github.com/wichmann-lab/psignifit/wiki/Pooling-Utility) utility of psignifit.
