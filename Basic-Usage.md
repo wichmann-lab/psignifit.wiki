@@ -1,6 +1,6 @@
 First [install](https://github.com/wichmann-lab/psignifit/wiki/Install) the toolbox. When you did so, you can fit psychometric functions as follows:
 
-Now get your data for each psychometric function in the form of a nx3 matrix (stimulus level | nCorrect | ntotal). When you are done it should look something like this:
+Now get your data for each psychometric function in the form of a _nx3 matrix (stimulus level | nCorrect | ntotal)_. When you are done it should look something like this:
 
     data =    [...
     0.0010,   45.0000,   90.0000;...  
@@ -44,11 +44,11 @@ res is now a struct which contains all information obtained from fitting your da
 
 This gives you the basic result of your fit. The five values reported are:
 
-1. the threshold
-2. the width (difference between the 95 and the 5 percent point of the unscaled sigmoid)
-3. lambda, the upper asymptote/lapse rate
-4. gamma, the lower asymptote/guess rate
-5. eta, scaling the extra variance introduced
+1. the _threshold_
+2. the _width_ (difference between the 95 and the 5 percent point of the unscaled sigmoid)
+3. _lambda_, the upper asymptote/lapse rate
+4. _gamma_, the lower asymptote/guess rate
+5. _eta_, scaling the extra variance introduced
 
 You can also do some basic plotting of the psychometric function and the posterior with the [plotting functions](https://github.com/wichmann-lab/psignifit/wiki/Plot-Functions).
 
