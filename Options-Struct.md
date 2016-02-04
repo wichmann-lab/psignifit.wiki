@@ -1,8 +1,8 @@
-Here we list all fields of the option struct in the format
+Here we list all fields of the option struct in the format:
 
 **options.[field]        = default Value**
 
-after it follow some explanation and allowed values
+After it follow some explanation and allowed values.
 
 ***
 
@@ -30,21 +30,19 @@ We also included the Gumbel and reversed Gumbel functions for asymmetric psychom
 ***
 
 **options.sigmoidHandle**  
-Here you may provide a handle to your own sigmoid which takes two
-parameters as input and hands back a function value. This should be
-vectorized or even a formula.
-However this is usually obtained from _options.sigmoidName_.
+Here you may provide a handle to your own sigmoid which takes two parameters as input and hands back a function value. This should be vectorized or even a formula.
+However, this is usually obtained from _options.sigmoidName_.
 
 ***
 
 **options.expType        = 'YesNo'**  
-This sets which parameters you want to be free and which you fix and to which values, for standard experiment types. Look at [Experiment Types](https://github.com/wichmann-lab/psignifit/wiki/Experiment-Types) for details.
+This sets which parameters you want to be free and which you fix, for standard experiment types. Look at [Experiment Types](https://github.com/wichmann-lab/psignifit/wiki/Experiment-Types) for details.
 
-_'YesNo'_, default sets all parameters free, which is suitable for a standard yes/no paradigm.  
+_'YesNo'_ (default) sets all parameters free, which is suitable for a standard yes/no paradigm.  
 
     options.expType        = 'YesNo';
 
-_'2AFC'_, fixes the lower asymptote to .5 and fits the rest, for 2 alternative forced choice experiments.  
+_'2AFC'_ fixes the lower asymptote to .5 and fits the rest, for 2 alternative forced choice experiments.  
 
     options.expType        = '2AFC';
 
@@ -60,7 +58,7 @@ _'equalAsymptote'_ sets the condition that upper and lower asymptote are equal, 
 ***
 
 **options.estimateType   = 'MAP'**  
-Which point estimate you want from the analysis.
+which point estimate you want from the analysis
 
 _'MAP'_ The MAP estimator is the maximum a posteriori computed from the posterior.  
 
@@ -74,15 +72,14 @@ _'mean'_ The posterior mean. In a Bayesian sense a more suitable estimate, the e
 
 **options.stepN   = [40,40,20,20,20]**  
 **options.mbStepN = [25,20,10,10,20]**  
-This sets the number of grid points on each dimension in the final fitting (_stepN_) and in the moving of borders (_mbStepN_) the order is  
-_[threshold,width,upper asymptote,lower asymptote,variance scaling]_
+This sets the number of grid points on each dimension in the final fitting (_stepN_) and in the moving of borders (_mbStepN_). The order is _[threshold,width,upper asymptote,lower asymptote,variance scaling]_
 
 You may change this if you need more accurate estimates on the sparsely sampled parameters.
-For example to get an more exact estimate on the lapse rate/upper asymptote plug in  
+For example to get an more exact estimate on the lapse rate/upper asymptote plug in: 
 
     options.stepN=[40,40,50,20,20];  
 
-now the lapse rate is sampled at 50 places giving you a much more exact and smooth curve for comparisons.
+Now the lapse rate is sampled at 50 places giving you a much more exact and smooth curve for comparisons.
 
 ***
 
@@ -102,7 +99,7 @@ will return 4 confidence intervals for each parameter for example.
 ***
 
 **options.CImethod       ='percentiles'**  
-this sets how the confidence intervals are computed in getConfRegion.m possible variants are:  
+This sets how the confidence intervals are computed in _getConfRegion.m_. Possible variants are:  
        _'project'_ -> project the confidence region on each axis  
        _'stripes'_ -> find a threshold with (1-alpha) above it  
    _'percentiles'_ -> find alpha/2 and 1-alpha/2 percentiles  
@@ -111,16 +108,27 @@ this sets how the confidence intervals are computed in getConfRegion.m possible 
 ***
 
 **options.threshPC       = .5**  
-Which percent correct correspond to the threshold? Given in Percent correct on the unscaled sigmoid (reaching from 0 to 1):
+Which percent correct correspond to the threshold? Given in percent correct on the unscaled sigmoid (reaching from 0 to 1):
 
 For example to define the threshold as 90% correct try:  
 
     options.threshPC       = .9;
 
+For details have a look at [How to Change the Threshold Percent Correct](https://github.com/wichmann-lab/psignifit/wiki/How-to-Change-the-Threshold-Percent-Correct).
+
+***
+
+**options.priors  = getStandardPriors()**
+
+This field contains a cell array of function handles, which define the priors for each parameter.
+If you want to set your priors manually, here is the place for it.
+
+For details on how do change these refer to [Priors](https://github.com/wichmann-lab/psignifit/wiki/Priors)
+
 ***
 
 **options.betaPrior      = 10**
-This sets the strength of the Prior in favour of a binomial observer. Larger values correspond to a stronger prior. We choose this value after a rather large number of simulations. Refer to the paper to learn more about this.
+This sets the strength of the Prior in favour of a binomial observer. Larger values correspond to a stronger prior. We choose this value after a rather large number of simulations. Refer to [Priors](https://github.com/wichmann-lab/psignifit/wiki/Priors) to learn more about this.
 
 ***
 
@@ -179,7 +187,7 @@ This for example would exclude fewer values and more conservative movement of th
 ***
 
 **options.moveBorders    = 1**  
-Toggles the movement of borders by _moveBorders.m_  Usually this is good to concentrate on the right area in the parameter space.  
+toggles the movement of borders by _moveBorders.m_. Usually this is good to concentrate on the right area in the parameter space.  
 
     options.moveBorders    = 1;  
 
@@ -192,7 +200,7 @@ your posterior will always use the initial setting for the borders. This is usef
 ***
 
 **options.dynamicGrid    = 0**
-Toggles the useage of a dynamic/adaptive grid. There was hope for a more exact estimate by this, but although the curves look smoother the confidence intervals were not more exact. Thus this is deactivated by default.  
+toggles the useage of a dynamic/adaptive grid. There was hope for a more exact estimate by this, but although the curves look smoother the confidence intervals were not more exact. Thus this is deactivated by default.  
 
     options.dynamicGrid    = 1;  
     options.dynamicGrid    = 0;  
@@ -202,14 +210,14 @@ How many Likelihood evaluations are done per dimension to set the adaptive grid.
 
     options.GridSetEval    = 10000;  
 
-Only used with dynamic grid,-> by default not at all
+Only used with dynamic grid,-> by default not at all.
 
 **options.UniformWeight  = 0.5000**  
 How many times the average is added to each position while setting the adaptive grid. You may increase this number to get a more equally sampled grid or decrease it to get an even stronger focus of the sampling on the
 peak.  
 When you increase this value very much try to set _options.dynamicGrid = 0_; which produces an equal step size grid right away.
 
-As an example: Will produce a more focused grid which leaves the borders very weakly sampled.  
+As an example: This setting will produce a more focused grid which leaves the borders very weakly sampled.  
 
     options.UniformWeight  = 0.01000;  
 
