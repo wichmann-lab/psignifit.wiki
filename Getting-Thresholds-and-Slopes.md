@@ -1,7 +1,7 @@
 ## obtaining threshold values 
 For comparison to other estimation techniques we provide functions to calculate thresholds at any given percent correct. 
 
-The first function is **getThreshold(result, pCorrect, unscaled)**. It calculates the threshold of the function fit in result with **pCorrect** proportion correct. **Unscaled** toggles, whether you refer to the **pCorrect** obtained in the experiment (default), or to the percent correct on the original function unscaled by guessing and lapse rate.
+The first function is _getThreshold_**(result, pCorrect, unscaled)**. It calculates the threshold of the function fit in result with **pCorrect** proportion correct. **Unscaled** toggles, whether you refer to the **pCorrect** obtained in the experiment (default), or to the percent correct on the original function unscaled by guessing and lapse rate.
 
 For example: This call will find the value at which our function reaches 90% correct:
     
