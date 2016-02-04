@@ -9,7 +9,7 @@ after it follow some explanation and allowed values
 **options.sigmoidName    = 'norm'**  
 This sets the type of sigmoid you fit to your data. 
 
-The dafault value 'norm' fits a cumulative gaussian to your data.  
+The default value _'norm'_ fits a cumulative Gaussian to your data.  
     
     options.sigmoidName    = 'norm';
 
@@ -17,12 +17,12 @@ Another standard alternative is the logistic function.
     
     options.sigmoidName    = 'logistic';
 
-For data on a logscale you may want to fit a log-normal distribution or a Weibull which you invoce with:  
+For data on a log-scale you may want to fit a log-normal distribution or a Weibull which you invoke with:  
 
     options.sigmoidName    = 'logn'; 
     options.sigmoidName    = 'weibull';
 
-We also included the gumbel and reversed gumbel functions for asymmetric psychometric functions. The gumbel has a longer lower tail the reversed gumbel a longer upper tail.  
+We also included the Gumbel and reversed Gumbel functions for asymmetric psychometric functions. The Gumbel has a longer lower tail the reversed Gumbel a longer upper tail.  
 
     options.sigmoidName    = 'gumbel';
     options.sigmoidName    = 'rgumbel';
@@ -33,39 +33,40 @@ We also included the gumbel and reversed gumbel functions for asymmetric psychom
 Here you may provide a handle to your own sigmoid which takes two
 parameters as input and hands back a function value. This should be
 vectorized or even a formula.
-However this is usually obtained from options.sigmoidName.
+However this is usually obtained from _options.sigmoidName_.
 
 ***
 
 **options.expType        = 'YesNo'**  
-This sets which parameters you want to be free and which you fix and to which values, for standard experiment types.
+This sets which parameters you want to be free and which you fix and to which values, for standard experiment types. Look at [Experiment Types](https://github.com/wichmann-lab/psignifit/wiki/Experiment-Types) for details.
 
-'YesNo', default sets all parameters free, which is suitable for a standard yes/no paradigm.  
+_'YesNo'_, default sets all parameters free, which is suitable for a standard yes/no paradigm.  
 
     options.expType        = 'YesNo';
 
-'2AFC', fixes the lower asymptote to .5 and fits the rest, for 2 alternative forced choice experiments.  
+_'2AFC'_, fixes the lower asymptote to .5 and fits the rest, for 2 alternative forced choice experiments.  
 
     options.expType        = '2AFC';
 
-'nAFC', fixes the lower asymptote to 1/n and fits the rest. For this type of experiment you MUST also provide options.expN the number of alternatives. As an example with 3 alternatives:  
+_'nAFC'_, fixes the lower asymptote to 1/n and fits the rest. For this type of experiment you MUST also provide _options.expN_ the number of alternatives. As an example with 3 alternatives:  
 
     options.expType        = 'nAFC';  
     options.expN           = 3;
 
-'equalAsymptote' sets the condition that upper and lower asymptote are equal, but may be variable.  
-options.expType        = 'equalAsymptote';
+_'equalAsymptote'_ sets the condition that upper and lower asymptote are equal, but may be variable.  
+
+    options.expType        = 'equalAsymptote';
 
 ***
 
 **options.estimateType   = 'MAP'**  
 Which point estimate you want from the analysis.
 
-'MAP' The MAP estimator is the maximum a posteriori computed from the posterior.  
+_'MAP'_ The MAP estimator is the maximum a posteriori computed from the posterior.  
 
     options.estimateType   = 'MAP';
 
-'mean' The posterior mean. In a Bayesian sence a more suitable estimate, the expected value of the Posterior.  
+_'mean'_ The posterior mean. In a Bayesian sense a more suitable estimate, the expected value of the Posterior.  
 
     options.estimateType   = 'mean';
 
@@ -73,8 +74,8 @@ Which point estimate you want from the analysis.
 
 **options.stepN   = [40,40,20,20,20]**  
 **options.mbStepN = [25,20,10,10,20]**  
-This sets the number of grid points on each dimension in the final fitting (stepN) and in the moving of borders mbStepN the order is  
-[threshold,width,upper asymptote,lower asymptote,variance scaling]
+This sets the number of grid points on each dimension in the final fitting (_stepN_) and in the moving of borders (_mbStepN_) the order is  
+_[threshold,width,upper asymptote,lower asymptote,variance scaling]_
 
 You may change this if you need more accurate estimates on the sparsely sampled parameters.
 For example to get an more exact estimate on the lapse rate/upper asymptote plug in  
@@ -96,9 +97,9 @@ For example to get 99% confidence intervals try:
 
 **options.CImethod       ='percentiles'**  
 this sets how the confidence intervals are computed in getConfRegion.m possible variants are:  
-       'project' -> project the confidence region on each axis  
-       'stripes' -> find a threshold with (1-alpha) above it  
-   'percentiles' -> find alpha/2 and 1-alpha/2 percentiles  
+       _'project'_ -> project the confidence region on each axis  
+       _'stripes'_ -> find a threshold with (1-alpha) above it  
+   _'percentiles'_ -> find alpha/2 and 1-alpha/2 percentiles  
                     (alpha = 1-confP)  
 
 ***
@@ -113,7 +114,7 @@ For example to define the threshold as 90% correct try:
 ***
 
 **options.betaPrior      = 10**
-This sets the strength of the Prior in favor of a binomial observer. Larger values correspond to a stronger prior. We choose this value after a rather large number of simulations. Refer to the paper to learn more about this.
+This sets the strength of the Prior in favour of a binomial observer. Larger values correspond to a stronger prior. We choose this value after a rather large number of simulations. Refer to the paper to learn more about this.
 
 ***
 
@@ -127,7 +128,7 @@ have multiple graphic cards in your computer.
 **options.poolMaxGap     = inf;**  
 **options.poolMaxLength  = inf;**      
 **options.poolxTol       = 0;**          
-These options set how your data is pooled into blocks. Your data is only pooled if your data Matrix has more than nblocks lines. Then we pool together a maximum of poolMaxLength trials, which are separated by a maximum of 1 trial of other stimulus levels. If you want you may specify a tolerance in stimulus level to pool trials, but by default we only pool trials with exactly the same number of trials.
+These options set how your data is pooled into blocks. Your data is only pooled if your data Matrix has more than _nblocks_ lines. Then we pool together a maximum of _poolMaxLength_ trials, which are separated by a maximum of _poolMaxGap_ trial of other stimulus levels. If you want you may specify a tolerance in stimulus level _poolxTol_ to pool trials, but by default we only pool trials with exactly the same number of trials.
 
 ***
 
@@ -149,17 +150,16 @@ For example this would set the borders to
                   .5,.5 ...   % a fixed lower asymptote at .05  
             exp(-20),.2];     % a maximum on the variance scale of .2  
 
-NOTE: By this you artificially exclude all values out of this range. Only exclude parameter values, which are truely impossible!
+NOTE: By this you artificially exclude all values out of this range. Only exclude parameter values, which are impossible!
       
 ***
 
 **options.setBordersType = 0**  
-% The method to set the outer borders of the grid. You find it's use in
-% setBorders.m  
+The method to set the outer borders of the grid. You find it's use in _setBorders.m  _
 
     options.setBordersType = 0;  
 
-This is more or less legacy by now.
+This is legacy by now.
 
 ***
 
@@ -167,12 +167,13 @@ This is more or less legacy by now.
 Parts of the grid which produce marginal values below this are considered 0 and are excluded from the calculation in moveBorders.m ; it should be a very small value and at least smaller than 1/(max(stepN)).
 
 This for example would exclude fewer values and more conservative movement of the borders:  
-options.maxBorderValue = exp(-20);
+
+    options.maxBorderValue = exp(-20);
 
 ***
 
 **options.moveBorders    = 1**  
-Toggles the movement of borders by moveBorders.m  Usually this is good to concentrate on the right area in the parameter space.  
+Toggles the movement of borders by _moveBorders.m_  Usually this is good to concentrate on the right area in the parameter space.  
 
     options.moveBorders    = 1;  
 
@@ -180,7 +181,7 @@ If you set
 
     options.moveBorders    = 0;  
 
-your posterior will always use the initial setting for the borders. This is usefull if you set options.borders by hand and do not want psignifit to move them after this.
+your posterior will always use the initial setting for the borders. This is useful if you set options.borders by hand and do not want psignifit to move them after this.
 
 ***
 
@@ -200,23 +201,25 @@ Only used with dynamic grid,-> by default not at all
 **options.UniformWeight  = 0.5000**  
 How many times the average is added to each position while setting the adaptive grid. You may increase this number to get a more equally sampled grid or decrease it to get an even stronger focus of the sampling on the
 peak.  
-When you increase this value very much try to set options.dynamicGrid = 0; which produces an equal stepsize grid right away.
+When you increase this value very much try to set _options.dynamicGrid = 0_; which produces an equal step size grid right away.
 
 As an example: Will produce a more focused grid which leaves the borders very weakly sampled.  
-options.UniformWeight  = 0.01000;  
+
+    options.UniformWeight  = 0.01000;  
+
 Only used with dynamic grid,-> by default not at all
 
 ***
 
 **options.widthalpha     = .05**  
-This changes how the width of a psychometric function is defined width= psi^(-1)(1-alpha) - psi^(-1)(alpha)
-where psi^(-1) is the inverse of the sigmoid function. widthalpha must be between 0 and .5 excluding
+This changes how the width of a psychometric function is defined _width= psi^(-1)(1-alpha) - psi^(-1)(alpha)_
+where _psi^(-1)_ is the inverse of the sigmoid function. _widthalpha_ must be between 0 and .5 excluding
 
-Thus this would enable the useage of the interval from .1 to .9 as the width for example:
+Thus this would enable the usage of the interval from .1 to .9 as the width for example:
 
     options.widthalpha     = .1;
 
 ***
 
 **options.logspace:      = 0**
-This is triggered when you fit lognormal or Weibull functions, which are fitted in logspace. This is an internal variable which is used to pass this information to all functions. It is of no interest for a user.
+This is triggered when you fit log-normal or Weibull functions, which are fitted in log-space. This is an internal variable which is used to pass this information to all functions. It is of no interest for a user.
