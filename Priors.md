@@ -1,10 +1,10 @@
-The content of this page also come as demo_004. with the toolbox. There you can directly try out the commands yourself. 
+The content of this page also come as _demo_004.m_ with the toolbox. There you can directly try out the commands yourself. 
 
 Priors give you effective control over which parameters of the psychometric function are considered for fitting and all confidence statements. There is no way to do Bayesian statistics without a prior.
 
 ### Staying with the standard
 First: let's have a look what psignifit does if you do not specify a prior explicitly:
-Then psignifit chooses a prior which assumes that you sampled the whole psychometric function. Specifically it assumes that the threshold is within the range of  the data and with decreasing probability up to half the range above or below the measured data. For the width we assume that it is somewhere between two times the minimal distance of two measured stimulus levels, and the range of the data or with decreasing probability up two 3 times the range of the data.
+Then psignifit chooses a prior which assumes that you sampled the whole psychometric function. Specifically it assumes that the _threshold_ is within the range of  the data and with decreasing probability up to half the range above or below the measured data. For the _width_ we assume that it is somewhere between two times the minimal distance of two measured stimulus levels, and the range of the data or with decreasing probability up two 3 times the range of the data.
 
 to illustrate this we plot the priors from our example function:
 
@@ -32,17 +32,15 @@ to illustrate this we plot the priors from our example function:
 
 You should check that the assumptions we make for the heuristic to work are actually true in the case of your data. e.g. check, whether one of the following statements holds:
 
-1. You understand what our priors mean exactly and judge them to be appropriate.
+1. You understand what our priors mean and judge them to be appropriate.
 2. You are sure you recorded a trial well above and a trial well below threshold. 
 3. Your posterior concentrates on an area for which the prior was constant.
 
 
 ## adjusting the realistic range
-There are situations for which the assumptions for our standard prior do not hold. For example when adaptive methods are used or you fit incomplete datasets. To fit these correctly psignifit allows you to set the realistic range for the threshold/ the range of data you expect to measure manually. In this part we show how to do this.
+There are situations for which the assumptions for our standard prior do not hold. For example when adaptive methods are used or you fit incomplete datasets. To fit these correctly psignifit allows you to set the realistic range for the threshold the range of data you would measure in a constant stimulus design manually. In this part we show how to do this.
 
-For example consider the following dataset, which is a simulation of a 3-down-1-up staircase procedure with 50 trials on a yes-no experiment. This samples considerably above threshold. In this case the true  threshold and width were 1. 
-Thus the assumption that we know that the threshold is in the range of
-the data is clearly violated. 
+For example consider the following dataset, which is a simulation of a 3-down-1-up staircase procedure with 50 trials on a yes-no experiment. This method samples considerably above threshold. In this case the true threshold and width were 1. Thus the assumption that we know that the threshold is in the range of the data is clearly violated. 
 
     data=[...
     1.5000    3.0000    3.0000;...
@@ -80,14 +78,14 @@ We first have a look at the fitted function
 
 [[images/demo_004_3.png]]
 
-You should notice that the percent correct is larger than 50 and we did not measure a stimulus level clearly below threshold. Thus it might be that the theshold is below our data, as it is the case actually in our example. This is a common problem with adaptive procedures, which do not explore the full possible stimulus range. Then our heuristic for the prior may easily fail.
+You should notice that the percent correct is larger than 50 and we did not measure a stimulus level clearly below _threshold_. Thus it might be that the _threshold_ is below our data, as it is the case actually in our example. This is a common problem with adaptive procedures, which do not explore the full possible stimulus range. Then our heuristic for the prior may easily fail.
 
 You can see how the prior influences the result by looking at the marginal plot for the threshold as well:
 
     figure;
     plotMarginal(res,1)
 
-note that the dashed grey line, which marks the prior goes down where there is still posterior probability. This shows that the prior has an influence on the outcome. 
+note that the dashed grey line, which marks the prior, decreases in a range with  posterior probability. This shows that the prior has an influence on the outcome. 
 
 To "heal" this psignifit allows you to pass another range, for which you believe in the assumptions of our prior. The prior will be set as for the true data range, but for the provided range. For our example dataset we might give a generous range and assume the possible range is .5 to 1.5 
 
@@ -100,7 +98,7 @@ We can now have a look how the prior changed:
 
 [[images/demo_004_4.png]]
 
-By having a look at the marginal plot we can see that there is no area where the prior dominates the posterior anymore. Thus our result for the threshold is now dominated by the data everywhere.
+By having a look at the marginal plot we can see that there is no area where the prior dominates the posterior anymore. Thus our result for the threshold is now dominated by the data. Note also that the credible interval now extends considerably further down as well.
 
     figure;
     plotMarginal(resRange,1);
