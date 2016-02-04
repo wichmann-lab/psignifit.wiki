@@ -27,7 +27,7 @@ The following fields of the plotOptions struct may be provided (the value gives 
     plotOptions.CIthresh       = false;            % plot a confidence interval at threshold
 
 ## plotMarginal
-This function plots the marginal posterior density for a single parameter. As input it requires a results struct, the parameter to plot and optionally a handle to an axis to plot in and an options struct. (As usual 1 = threshold, 2 = width, 3 = lambda, 4 = gamma, 5 = sigma)
+This function plots the marginal posterior density for a single parameter. As input it requires a results struct, the parameter to plot and optionally a handle to an axis to plot in and an options struct. (As usual **1 = threshold, 2 = width, 3 = lambda, 4 = gamma, 5 = sigma**)
 
     plotMarginal(result,dim,plotOptions)
 
