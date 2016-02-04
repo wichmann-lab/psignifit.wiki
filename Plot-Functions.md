@@ -1,13 +1,13 @@
 Here the basic plot functions which come with the toolbox are explained. Most of the functions return the handle of the axis they plotted in to enable you to plot further details and change axis properties after the plot. 
 
-## plotPsych ##
-This function plots the fitted psychometric function with the measured data. It takes the result struct you want to plot, an optional handle to the axis to plot in and an struct with plotting options as input.
+## plotPsych 
+This function plots the fitted psychometric function with the measured data. It takes the _result_ struct you want to plot and an optional _plotOptions_ struct with plotting options as input.
 
     plotPsych(result,plotOptions)
 
 [[images/demo_005_1.png]]
 
-The following fields of the plotOptions struct may be provided (the value gives the standard value):
+The following fields of the _plotOptions_ struct may be provided (the value gives the standard value):
 
     plotOptions.h              = gca;              % axes handle to plot in
     plotOptions.dataColor      = [0,105/255,170/255];  % colour of the data points
@@ -27,7 +27,7 @@ The following fields of the plotOptions struct may be provided (the value gives 
     plotOptions.CIthresh       = false;            % plot a confidence interval at threshold
 
 ## plotMarginal
-This function plots the marginal posterior density for a single parameter. As input it requires a results struct, the parameter to plot and optionally a handle to an axis to plot in and an options struct. (As usual **1 = threshold, 2 = width, 3 = lambda, 4 = gamma, 5 = sigma**)
+This function plots the marginal posterior density for a single parameter. As input it requires a results struct, the parameter to plot and optionally a handle to an axis to plot in and an options struct. (As usual _1 = threshold, 2 = width, 3 = lambda, 4 = gamma, 5 = sigma_)
 
     plotMarginal(result,dim,plotOptions)
 
@@ -35,7 +35,7 @@ This function plots the marginal posterior density for a single parameter. As in
 
 The grey shadow corresponds to the chosen confidence interval and the black line shows the point estimate for the plotted parameter. The prior is also included in the plot as a grey dashed line.
 
-In the options struct you may set the following options again with their respective default values assigned to change the behaviour of the plot:
+In the _plotOptions_ struct you may set the following options with their respective default values assigned to change the behaviour of the plot:
 
     plotOptions.h              = gca;                 % axes handle to plot in
     plotOptions.lineColor      = [0,105/255,170/255]; % colour of the density
@@ -57,7 +57,7 @@ This plots 2 dimensional posterior marginals. As input this function expects the
 
 [[images/demo_005_3.png]]
 
-As options the following fields in plotOptions can be set: 
+As options the following fields in _plotOptions_ can be set: 
 
     plotOptions.h         = gca;               % axes handle to plot in
     plotOptions.colorMap  = getColormap;       % A colourmap for the posterior
@@ -76,7 +76,7 @@ This function is a tool to look at the posterior density of the parameter. It pl
 
 
 ## plotPrior
-As a tool this function plots the actually used priors of the provided result struct.
+As a tool this function plots the used priors of the provided result struct.
 
     plotPrior(result)
 
