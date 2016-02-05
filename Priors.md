@@ -73,14 +73,23 @@ We fit this assuming the same lapse rate for yes and for no.
 
 by default this gives us a cumulative normal fit, which is fine for now.
 
-We first have a look at the fitted function
+The prior for this function looks like this:
+
+    plotPrior(res)
+
+[[images/demo_004_8.png]]
+
+, which is not particularly conspicuous. Comparing the functions to the stimulus range shows that we still expect a reasonably sampled psychometric function with threshold in the sampling range. 
+
+
+But now, have a look at the fitted function:
 
     figure; 
     plotPsych(res); 
 
 [[images/demo_004_2.png]]
 
-You should notice that the percent correct is larger than 50 and we did not measure a stimulus level clearly below _threshold_. Thus it might be that the _threshold_ is below our data, as it is the case actually in our example. This is a common problem with adaptive procedures, which do not explore the full possible stimulus range. Then our heuristic for the prior may easily fail.
+You should notice that the percent correct is larger than 50 and we did not measure a stimulus level clearly below _threshold_. Thus it might be that the _threshold_ is below our data, as it is the case in our example. This is a common problem with adaptive procedures, which do not explore the full possible stimulus range. Then our heuristic for the prior may easily fail.
 
 You can see how the prior influences the result by looking at the marginal plot for the threshold as well:
 
