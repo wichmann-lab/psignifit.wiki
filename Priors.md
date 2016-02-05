@@ -32,7 +32,7 @@ to illustrate this we plot the priors from our example function:
 
 The panels in the top row show the prior densities for _threshold_, _width_ and lapse rate respectively. In the second row psychometric functions corresponding to the 0, 25, 75 and 100\% quantiles of the prior are plotted in colour. The other parameters of the functions are left at the prior mean value, which is also marked in all panels in black. As an orientation the small black dots in the lower panels mark the levels at which data were sampled.
 
-You should check that the assumptions we make for the heuristic to work are actually true in the case of your data. e.g. check, whether one of the following statements holds:
+You should check that the assumptions we make for the heuristic to work are actually true in the case of your data. e.g. check, whether (at least) one of the following statements holds:
 
 1. You understand what our priors mean and judge them to be appropriate.
 2. You are sure you recorded a trial well above and a trial well below threshold. 
