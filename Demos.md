@@ -8,10 +8,12 @@ The corresponding entry in this Wiki is [Basic Useage](https://github.com/wichma
 ### demo_002
 Demo_002 explains all the options offered for the fitting process. 
 
-The corresponding entry in this Wiki is ["The Options Struct"](https://github.com/wichmann-lab/psignifit/wiki/The-Options-Struct)
+The corresponding entry in this Wiki is ["Options Struct"](https://github.com/wichmann-lab/psignifit/wiki/Options-Struct)
 
 ### demo_003
-Demo_003 lists the fields in the result struct. For this, there is no corresponding Wiki entry.
+Demo_003 lists the fields in the result struct.
+
+The corresponding entry in this Wiki is ["Result Struct"](https://github.com/wichmann-lab/psignifit/wiki/Result-Struct).
 
 ### demo_004
 Demo_004 illustrates the default priors, which are the ones used in our tests. Furthermore it explains why and how to choose different priors sometimes.
