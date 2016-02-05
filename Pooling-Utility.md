@@ -1,6 +1,6 @@
 Psignifit comes with an automatic pooling utility, which can pool trials of very similar stimulus levels into blocks to reduce the time required for fitting, to profit from the beta-binomial model and to improve interpretability of data-plots. 
 
-By default this utility is invoked if you provide more than 25 blocks of data or all your blocks contain only one block and pools all trials with exactly equal stimulus levels. This behaviour is coded in the following _option_ struct fields: 
+By default this utility is invoked if you provide more than 25 blocks of data or all your blocks contain only one trial. Psignifit pools all trials with exactly equal stimulus levels. This behaviour is coded in the following _option_ struct fields: 
 
     options.nblocks        = 25;   % number of blocks required to start pooling
     options.poolMaxGap     = inf;  % maximal number of trials with other stimulus levels between pooled trials
@@ -13,7 +13,7 @@ This way of pooling data is presumably acceptable for many datasets, but pooling
 
 ***
 
-For illustration we will use a dataset obtained from running a Quest run with 400 trials. 
+For illustration we will use a dataset obtained from running a Quest run with 400 trials, which comes with the toolbox in _demo_008_
 
 First we fit this dataset using the settings for a 2AFC experiment and a normal distribution. See [Priors](https://github.com/wichmann-lab/psignifit/wiki/Priors) for arguments why we pass a stimulusRange here.
 
