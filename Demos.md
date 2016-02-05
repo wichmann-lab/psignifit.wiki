@@ -29,3 +29,11 @@ The corresponding entry in this Wiki is ["Plot Functions"](https://github.com/wi
 Demo_006 demonstrates the use of some of our convenience functions. 
 
 This demo contains ["Getting Thresholds and Slopes"](https://github.com/wichmann-lab/psignifit/wiki/Getting-Thresholds-and-Slopes), ["How to Detect Interval Biases"](https://github.com/wichmann-lab/psignifit/wiki/Interval-Bias), "How to investigate the model-fit" and How the "quick and dirty mode" works and differs from the proper fitting procedure.
+
+### demo_007 
+Demo_007 demonstrate the use of psignifit 4 for users of psignifit 2.5.
+
+### demo_008
+Demo_008 illustrates the use of the automatic pooling utility.
+
+The corresponding page in this Wiki is ["Pooling Utility"](https://github.com/wichmann-lab/psignifit/wiki/Pooling-Utility)
