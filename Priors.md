@@ -30,6 +30,8 @@ to illustrate this we plot the priors from our example function:
 
 [[images/demo_004_1.png]]
 
+The panels in the top row show the prior densities for _threshold_, _width_ and lapse rate respectively. In the second row psychometric functions corresponding to the 0, 25, 75 and 100\% quantiles of the prior are plotted in colour. The other parameters of the functions are left at the prior mean value, which is also marked in all panels in black. As an orientation the small black dots in the lower panels mark the levels at which data were sampled.
+
 You should check that the assumptions we make for the heuristic to work are actually true in the case of your data. e.g. check, whether one of the following statements holds:
 
 1. You understand what our priors mean and judge them to be appropriate.
@@ -76,7 +78,7 @@ We first have a look at the fitted function
     figure; 
     plotPsych(res); 
 
-[[images/demo_004_3.png]]
+[[images/demo_004_2.png]]
 
 You should notice that the percent correct is larger than 50 and we did not measure a stimulus level clearly below _threshold_. Thus it might be that the _threshold_ is below our data, as it is the case actually in our example. This is a common problem with adaptive procedures, which do not explore the full possible stimulus range. Then our heuristic for the prior may easily fail.
 
@@ -84,6 +86,8 @@ You can see how the prior influences the result by looking at the marginal plot 
 
     figure;
     plotMarginal(res,1)
+
+[[images/demo_004_3.png]]
 
 note that the dashed grey line, which marks the prior, decreases in a range with  posterior probability. This shows that the prior has an influence on the outcome. 
 
