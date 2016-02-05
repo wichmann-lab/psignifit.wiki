@@ -1,4 +1,4 @@
-Psignifit returns the fitted psychometric function as a _struct_, which contains all results and information about the settings of psignifit used. Here we list all properties contained in the result structure and explain them shortly. To create an example _result struct_ simply run _demo_001_ or look at ["Basic Usage"](https://github.com/wichmann-lab/psignifit/wiki/Basic-Usage).
+Psignifit returns the fitted psychometric function as a _struct_, which contains all results and information about the settings of psignifit used. Here we list all properties contained in the result structure and explain them shortly. To create an example _result struct_ simply run _demo_001_ or follow the instructions in ["Basic Usage"](https://github.com/wichmann-lab/psignifit/wiki/Basic-Usage).
 
 ***
 
