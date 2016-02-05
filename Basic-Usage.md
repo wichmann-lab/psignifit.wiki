@@ -37,7 +37,7 @@ With those ingredients a simple call to psignifit will fit your function:
 
 You can find a list of the [possible options](https://github.com/wichmann-lab/psignifit/wiki/the-options-struct) here in the wiki.
 
-res is now a struct which contains all information obtained from fitting your data. The fit and the confidence intervals are found in
+_result_ is now a struct which contains all information obtained from fitting your data. The fit and the confidence intervals are found in
 
     result.Fit
     result.conf_intervals
