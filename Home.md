@@ -7,7 +7,7 @@ A paper describing our method in detail and showing tests for the congruency of 
 Also we are currently working on a python clone of Psignifit, which will be released this summer.
 
 ### Where to start?
-First, [install](https://github.com/wichmann-lab/psignifit/wiki/Install)/download the toolbox.
+First, [install](https://github.com/wichmann-lab/psignifit/wiki/Install) the toolbox.
 
 Then, have a look at the [Basic Usage](https://github.com/wichmann-lab/psignifit/wiki/Basic-Usage) or at the "demo_001.m" file, which cover similar content.
 
