@@ -1,24 +1,22 @@
 ## Obtaining Threshold Values 
 For comparison to other estimation techniques we provide functions to calculate thresholds at any given percent correct. 
 
-The first function is _getThreshold(res, pCorrect, unscaled)_. It calculates the threshold of the function fit in res for _pCorrect_ proportion correct. _Unscaled_ toggles, whether you refer to the _pCorrect_ obtained in the experiment (default), or to the percent correct on the original function unscaled by guessing and lapse rate.
+The first function is _getThreshold(res, pCorrect, unscaled)_. It calculates the threshold of the function fit in _res_ for _pCorrect_ proportion correct. _Unscaled_ toggles whether you refer to the _pCorrect_ obtained in the experiment (default), or to the percent correct on the original function unscaled by guessing and lapse rate.
 
 For example: This call will find the value at which our function reaches 90% correct:
     
     getThreshold(res,0.9)
 
 
-A use case for the unscaled case might be to find the threshold for the middle of the psychometric function independent of the guessing and lapse rate:
+A use case for the unscaled scenario might be to find the threshold for the middle of the psychometric function independent of the guessing and lapse rate:
 
     getThreshold(res,0.5,1)
-
-, which is exactly the definition of the threshold we use in the fitting.
 
 The function also computes worst case credible intervals for the threshold: 
 
     [threshold,CI] = getThreshold(res,0.5,1)
 
-The credible intervals are for the confidence levels given for your function fit. The credible intervals calculated by this function are conservative, when you move far away from the original threshold, as we simply assume the worst case for all other parameters instead of averaging over the values correctly.
+_Important note:_ The credible intervals psignifit 4 calculates are based on for the percent correct level specified in your options struct. The credible intervals calculated by this function are conservative, when you move far away from the original threshold, as we simply assume the worst case for all other parameters instead of averaging over the values correctly.
 
 ## Obtaining Slope Values
 We also provide two functions to calculate the slope of the psychometric function from the fits. These functions provide no credible intervals.
