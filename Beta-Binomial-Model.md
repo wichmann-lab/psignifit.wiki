@@ -3,7 +3,7 @@ Psignifit 4 allows to fit a beta-binomial model to data instead of the standard 
 Here we provide a very short introduction to the beta-binomial model. For more details refer to our [paper](https://github.com/wichmann-lab/psignifit/wiki). In our paper we show a broad range of simulations suggesting that using the beta-binomial model indeed helps to cover overdispersion.
 
 ### Definition
-According to the binomial model---the usual model for psychometric functions---each trial has a success probability given directly by the psychometric function evaluated at the given stimulus level. It is then drawn to be correct or incorrect independent of all other trials.
+According to the binomial model—the usual model for psychometric functions—each trial has a success probability given directly by the psychometric function evaluated at the given stimulus level. It is then drawn to be correct or incorrect independent of all other trials.
 
 In contrast, the _beta-binomial model_ assumes that the success probability itself is randomly drawn for each block from a [beta distribution](https://en.wikipedia.org/wiki/Beta_distribution) around the psychometric function value. Then the trials are drawn with their respective success probability. 
 
