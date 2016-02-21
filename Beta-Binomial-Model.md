@@ -1,6 +1,6 @@
-The Beta-Binomial model is a slightly altered model how the data are generated from a given psychometric function. Its purpose is to model overdispersion, i.e. to cover cases in which the numbers of correct trials are more variable than they should be according to the standard binomial observer.
+Psignifit 4 allows to fit a beta-binomial model to data instead of the standard binomial model. The beta-binomial model allows to model overdispersion, i.e. to cover cases in which the numbers of correct trials are more variable than they should be according to the standard binomial observer model.
 
-We employ the beta-binomial model in Psignifit 4 and thus want to give a short introduction to this model here. For more details refer to the paper. There we also show a broad range of simulations showing that using the beta-binomial model helps to cover overdispersion indeed.
+We employ the beta-binomial model in psignifit 4 and thus want to give a short introduction to this model here. For more details refer to our paper referenced . There we also show a broad range of simulations showing that using the beta-binomial model helps to cover overdispersion indeed.
 
 ### Definition
 According to the binomial model---the usual model for psychometric functions---each trial has a success probability given directly by the psychometric function evaluated at the given stimulus level. It is then drawn to be correct or incorrect independent of all other trials.
