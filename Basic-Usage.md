@@ -1,6 +1,6 @@
-First [install](https://github.com/wichmann-lab/psignifit/wiki/Install) the toolbox. When you did so, you can fit psychometric functions as follows:
+First [install](https://github.com/wichmann-lab/psignifit/wiki/Install) the toolbox. After successful installation of psignifit 4 you can fit psychometric functions as follows:
 
-Get your data for each psychometric function in the form of a _nx3 matrix (stimulus level | nCorrect | ntotal)_. When you are done it should look something like this:
+First get your data for each psychometric function in the form of a _nx3 matrix (stimulus level | nCorrect | ntotal)_. It should look something like this example dataset:
 
     data =    [...
     0.0010,   45.0000,   90.0000;...  
@@ -17,11 +17,11 @@ Get your data for each psychometric function in the form of a _nx3 matrix (stimu
     0.0080,   90.0000,   90.0000;...  
     0.0100,   90.0000,   90.0000];  
 
-Next you need a struct which allows you to change options for the fitting process. (The name of the struct does not matter; you may name it however you like.)  
+Second, you need a struct which allows you to change options for the fitting process. (The name of the struct does not matter; you may name it however you like.)  
     
     options             = struct;   % initialize as an empty struct
 
-Now you can set the different options with lines of the form [name].[field] as in the following lines:  
+You can set the different options with lines of the form [name].[field]:  
 
     options.sigmoidName = 'norm';   % choose a cumulative Gauss as the sigmoid  
     options.expType     = '2AFC';   % choose 2-AFC as the experiment type  
@@ -48,7 +48,7 @@ This gives you the basic result of your fit. The five values reported are:
 2. the _width_ (difference between the 95 and the 5 percent point of the unscaled sigmoid)
 3. _lambda_, the upper asymptote/lapse rate
 4. _gamma_, the lower asymptote/guess rate
-5. _eta_, scaling the extra variance introduced
+5. _eta_, scaling the extra variance introduced (a value near zero indicates your data to be basically binomially distributed, whereas values near one indicate severely overdispersed data)
 
 We provide some basic plotting of the psychometric function and the posterior with the [plotting functions](https://github.com/wichmann-lab/psignifit/wiki/Plot-Functions).
 
