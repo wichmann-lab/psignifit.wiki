@@ -35,14 +35,14 @@ The panels in the top row show the prior densities for _threshold_, _width_ and 
 You should check that the assumptions we make for the heuristic to work are actually true in the case of your data. e.g. check, whether (at least) one of the following statements holds:
 
 1. You understand what our priors mean and judge them to be appropriate.
-2. You are sure you recorded a trial well above and a trial well below threshold. 
+2. You are sure you recorded a trial above and a trial below threshold. 
 3. Your posterior concentrates on an area for which the prior was constant.
 
 
 ## Adjusting the Realistic Range
 There are situations for which the assumptions for our standard prior do not hold. For example when adaptive methods are used or you fit incomplete datasets. To fit these correctly psignifit allows you to set the realistic range for the threshold the range of data you would measure in a constant stimulus design manually. In this part we show how to do this.
 
-For example consider the following dataset, which is a simulation of a 3-down-1-up staircase procedure with 50 trials on a yes-no experiment. This method samples considerably above threshold. In this case the true threshold and width were 1. Thus the assumption that we know that the threshold is in the range of the data is clearly violated. 
+For example consider the following dataset, which is a simulation of a 3-down-1-up staircase procedure with 50 trials on a yes-no experiment. This method samples considerably above threshold. In this case the true threshold and width were 1. Thus the assumption that we know that the threshold **(threshold as defined in psignifit 4, not what 3-down-1-up defines as threshold!)** is in the range of the data is clearly violated. 
 
     data=[...
     1.5000    3.0000    3.0000;...
