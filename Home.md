@@ -2,7 +2,7 @@
 
 This Wiki hosts a manual and comments on our psignifit 4 software. If you miss information, or in case of errors or questions please contact us: heiko.schuett@uni-tuebingen.de or felix.wichmann@uni-tuebingen.de
 
-1. A paper describing our method in detail and showing tests for the congruency of our method is currently under review at _Vision Research_. We are hopeful that it will be published in the first half of 2016.
+1. A paper describing our method in detail and showing tests for the congruency of our method is currently under review at _Vision Research_. We are hopeful that it will be published in the first half of 2016: _Painfree and accurate Bayesian estimation of psychometric functions for (potentially) overdispersed data_ by Heiko H. Schütt, Stefan Harmeling, Jakob H. Mackee, and Felix A. Wichmann.
 
 2. We are working on a python clone of psignifit 4, and we anticipate it to be released this summer (July or August 2016).
 
