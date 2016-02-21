@@ -6,6 +6,8 @@ To use the function we first have to separate our dataset to produce two separat
 
 For demonstration purposes we produced different pairs of datasets, which combine to our standard test dataset (see [Basic Usage](https://github.com/wichmann-lab/psignifit/wiki/Basic-Usage)). In the demo _data11_ and _data12_, _data21_ and _data22_, and _data31_ and _data32_ are a pair each. Then we can explore whether our different pairs show biased behaviour:
 
+***
+
 We start with the first pair of data:
 
     biasAna(data11,data12,options)
@@ -14,9 +16,11 @@ This command will open a figure, which contains plots for the first dataset alon
 
 [[images/demo_006_2.png]]
 
-The top plot show the three psychometric functions, which for the first split of the data lie neatly on top of each other, graphically suggesting that the psychometric functions obtained for the two intervals are very similar and that no strong biases are present ("chi-by-eye").
+The top plot shows the three psychometric functions, which for the first split of the data lie neatly on top of each other, graphically suggesting that the psychometric functions obtained for the two intervals are very similar and that no strong biases are present ("chi-by-eye").
 
 Below we provide the posterior marginal plots for the threshold, width, lapse rate and guessing rate. These plots are diagnostic which aspects of the psychometric function changed between intervals.  For our first example these plots all confirm the visual impression obtained from the first plot. It seems neither of the parameters has changed much. 
+
+***
 
 Next, we check our second split of data:
 
@@ -30,6 +34,8 @@ This bias can be seen directly in the fitted psychometric functions, but also in
 
 As this kind of bias leads to relatively undisturbed inference for _threshold_ and _width_, the estimates from the original function are very likely still usable.
 
+***
+
 Now we have a look at our third splitting:
 
     biasAna(data31,data32,options)
@@ -41,6 +47,8 @@ In this case the guessing rate does not seem to differ between intervals, but th
 This can be observed in the plotted functions again or by observing that the posterior clearly favours different _thresholds_ for the two parts of the data. 
 
 If this type of bias occurs one should be careful in interpreting the results, as it seems that the two allegedly equal parts of the experiment would not yield equal results. Also the _width_ estimate of the combined function will not be the _width_ of the two functions in the two intervals, contaminating this measure as well.
+
+***
 
 ## Summary
 Use these plots to find if the psychometric functions for the two alternatives in 2IFC or 2AFC differ. This allows to find the relatively harmless biases in the guessing of observers and the much difficult to interpret and deal with "true performance" biases. 
