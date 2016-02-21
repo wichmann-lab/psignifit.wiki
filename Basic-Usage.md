@@ -28,16 +28,16 @@ Now you can set the different options with lines of the form [name].[field] as i
                                     % this sets the guessing rate to .5 (fixed) and  
                                     % fits the rest of the parameters  
 
-BTW: The other two options for _expType_ are _'YesNo'_ which enables a free upper and lower Asymptote and _'equalAsymptote'_, which assumes that the upper and the lower asymptote are equal. You find a more detailed description of the types [here](https://github.com/wichmann-lab/psignifit/wiki/Experiment-Types).
+BTW: Apart from the _nAFC_ (2AFC, 3AFC, ... ) we provide two other options for _expType_: First _'YesNo'_ which enables a free upper and lower Asymptote and, second, _'equalAsymptote'_, which assumes that the upper and the lower asymptote are equal. You find a more detailed description of the types [here](https://github.com/wichmann-lab/psignifit/wiki/Experiment-Types).
 
 
 With those ingredients a simple call to psignifit will fit your function: 
     
     result = psignifit(data,options);
 
-You can find a list of the [possible options](https://github.com/wichmann-lab/psignifit/wiki/the-options-struct) here in the wiki.
+You can find a complete list of the possible options [here](https://github.com/wichmann-lab/psignifit/wiki/the-options-struct).
 
-_result_ is now a struct which contains all information obtained from fitting your data. The fit and the confidence intervals are found in
+_result_ is a struct which contains all information obtained from fitting your data. Perhaps of primary interest are the fit and the confidence intervals:
 
     result.Fit
     result.conf_intervals
@@ -50,13 +50,13 @@ This gives you the basic result of your fit. The five values reported are:
 4. _gamma_, the lower asymptote/guess rate
 5. _eta_, scaling the extra variance introduced
 
-You can also do some basic plotting of the psychometric function and the posterior with the [plotting functions](https://github.com/wichmann-lab/psignifit/wiki/Plot-Functions).
+We provide some basic plotting of the psychometric function and the posterior with the [plotting functions](https://github.com/wichmann-lab/psignifit/wiki/Plot-Functions).
 
-For example running 
+For example, running 
 
     plotPsych(result)
 
-should plot the psychometric function we fit in this first introduction:
+plots the psychometric function given the data and options as provided and set above:
 
 [[images/demo_001_1.png]]
 
