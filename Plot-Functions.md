@@ -1,4 +1,4 @@
-Here the basic plot functions which come with the toolbox are explained. Most of the functions return the handle of the axis they plotted in to enable you to plot further details and change axis properties after the plot. 
+Here we explain the basic plot functions of psignifit 4. Most of the functions return the handle of the axis they plotted in to enable you to plot further details and change axis properties after the plot. 
 
 ## plotPsych 
 This function plots the fitted psychometric function with the measured data. It takes the _result_ struct you want to plot and an optional _plotOptions_ struct with plotting options as input.
