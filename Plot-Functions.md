@@ -9,22 +9,22 @@ This function plots the fitted psychometric function with the measured data. It 
 
 The following fields of the _plotOptions_ struct may be provided (the value gives the standard value):
 
-    plotOptions.h              = gca;              % axes handle to plot in
+    plotOptions.h              = gca;                  % axes handle to plot in
     plotOptions.dataColor      = [0,105/255,170/255];  % colour of the data points
-    plotOptions.plotData       = 1;                % Shall the data be plotted at all?
-    plotOptions.lineColor      = [0,0,0];          % Colour of the psychometric function
-    plotOptions.lineWidth      = 2;                % Thickness of the psychometric function
-    plotOptions.xLabel         = 'Stimulus Level'; % X-Axis label
-    plotOptions.yLabel         = 'Percent Correct';% Y-Axis label
-    plotOptions.labelSize      = 15;               % Font size for labels
-    plotOptions.fontSize       = 10;               % Tick Font size
-    plotOptions.fontName       = 'Helvetica';      % Font type
-    plotOptions.tufteAxis      = false;            % use custom drawn axis 
-    plotOptions.plotPar        = true;             % plot indications of threshold and asymptotes
-    plotOptions.aspectRatio    = false;            % sets the aspect ratio to a golden ratio
-    plotOptions.extrapolLength = .2;               % how far to extrapolate from the data
-                                                   % (in proportion of the data range) 
-    plotOptions.CIthresh       = false;            % plot a confidence interval at threshold
+    plotOptions.plotData       = 1;                    % Shall the data be plotted at all?
+    plotOptions.lineColor      = [0,0,0];              % Colour of the psychometric function
+    plotOptions.lineWidth      = 2;                    % Thickness of the psychometric function
+    plotOptions.xLabel         = 'Stimulus Level';     % X-Axis label
+    plotOptions.yLabel         = 'Percent Correct';    % Y-Axis label
+    plotOptions.labelSize      = 15;                   % Font size for labels
+    plotOptions.fontSize       = 10;                   % Tick Font size
+    plotOptions.fontName       = 'Helvetica';          % Font type
+    plotOptions.tufteAxis      = false;                % use custom drawn axis 
+    plotOptions.plotPar        = true;                 % plot indications of threshold and asymptotes
+    plotOptions.aspectRatio    = false;                % sets the aspect ratio to a golden ratio
+    plotOptions.extrapolLength = .2;                   % how far to extrapolate from the data
+                                                       % (in proportion of the data range) 
+    plotOptions.CIthresh       = false;                % plot a confidence interval at threshold
 
 ## plotMarginal
 This function plots the marginal posterior density for a single parameter. As input it requires a results struct, the parameter to plot and optionally a handle to an axis to plot in and an options struct. (As usual _1 = threshold, 2 = width, 3 = lambda, 4 = gamma, 5 = sigma_)
