@@ -79,7 +79,7 @@ The prior for this function looks like this:
 
 [[images/demo_004_8.png]]
 
-, which is not particularly conspicuous. Comparing the functions to the stimulus range shows that we still expect a reasonably sampled psychometric function with threshold in the sampling range. 
+which is not particularly conspicuous. Comparing the functions to the stimulus range shows that we still expect a reasonably sampled psychometric function with threshold in the sampling range. 
 
 
 But now, have a look at the fitted function:
