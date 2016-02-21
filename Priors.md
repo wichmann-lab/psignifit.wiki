@@ -89,7 +89,7 @@ But now, have a look at the fitted function:
 
 [[images/demo_004_2.png]]
 
-You should notice that the percent correct is larger than 50 and we did not measure a stimulus level clearly below _threshold_. Thus it might be that the _threshold_ is below our data, as it is the case in our example. This is a common problem with adaptive procedures, which do not explore the full possible stimulus range. Then our heuristic for the prior may easily fail.
+You should notice that the percent correct is larger than 50 and we did not measure a stimulus level clearly below _threshold_ (as defined in psignifit 4). Thus it might be that the _threshold_ is below our data, as it is the case in our example. This is a common problem with adaptive procedures, which do not explore the full possible stimulus range. Then our heuristic for the prior may easily fail.
 
 You can see how the prior influences the result by looking at the marginal plot for the threshold as well:
 
