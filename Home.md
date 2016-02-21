@@ -1,10 +1,10 @@
-### Welcome to the Psignifit 4 wiki!
+### Welcome to the psignifit 4 wiki!
 
-This Wiki is supposed to host a manual and comments on this program. If you miss information or in case of errors or questions contact us via heiko.schuett@uni-tuebingen.de directly.
+This Wiki hosts a manual and comments on our psignifit 4 software. If you miss information, or in case of errors or questions please contact us: heiko.schuett@uni-tuebingen.de or felix.wichmann@uni-tuebingen.de
 
-A paper describing our method in detail and showing tests for the congruency of our method is under review currently.
+1. A paper describing our method in detail and showing tests for the congruency of our method is currently under review at _Vision Research_. We are hopeful that it will be published in the first half of 2016.
 
-Also we are currently working on a python clone of Psignifit, which will be released this summer.
+2. We are working on a python clone of psignifit 4, and we anticipate it to be released this summer (July or August 2016).
 
 ### Where to start?
 First, [install](https://github.com/wichmann-lab/psignifit/wiki/Install) the toolbox.
