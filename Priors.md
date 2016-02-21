@@ -36,7 +36,7 @@ You should check that the assumptions we make for the heuristic to work are actu
 
 1. You understand what our priors mean and judge them to be appropriate.
 2. You are sure you recorded a trial above and a trial below threshold. 
-3. Your posterior concentrates on an area for which the prior was constant.
+3. Your posterior concentrates on an area for which the prior was (nearly) constant.
 
 
 ## Adjusting the Realistic Range
