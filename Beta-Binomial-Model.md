@@ -16,7 +16,7 @@ i.e. the mean of the beta-distribution is the value of the psychometric function
 
 The beta-binomial induces two changes:
 
-1. The variance of the blocks around the psychometric function is increased, depending on the variance of the beta-distribution. We set the variance of the beta-distribution to eta times the maximum possible value. In our software eta is the 5th parameter of our psychometric function---this 5th parameter is not part of any other psychometric function software as far as we are aware (as of 21.02.2016).
+1. The variance of the blocks around the psychometric function is increased, depending on the variance of the beta-distribution. We set the variance of the beta-distribution to eta times the maximum possible value. In our software eta is the 5th parameter of our psychometric function—this 5th parameter is not part of any other psychometric function software as far as we are aware (as of 21.02.2016).
 2. The trials within one block are no longer independent but positively associated. 
 
 ### Practical consequences & Interpretation
