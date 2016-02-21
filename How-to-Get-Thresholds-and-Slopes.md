@@ -16,7 +16,7 @@ The function also computes worst case credible intervals for the threshold:
 
     [threshold,CI] = getThreshold(res,0.5,1)
 
-_Important note:_ The credible intervals psignifit 4 calculates are based on for the percent correct level specified in your options struct. The credible intervals calculated by this function are conservative, when you move far away from the original threshold, as we simply assume the worst case for all other parameters instead of averaging over the values correctly.
+_Important note:_ The credible intervals psignifit 4 calculates are based on for the percent correct level specified in your options struct (default is half-way up the sigmoid; information regarding the change of this value can be found [here](https://github.com/wichmann-lab/psignifit/wiki/How-to-Change-the-Threshold-Percent-Correct)). The credible intervals calculated by this function are conservative, when you move far away from the original threshold, as we simply assume the worst case for all other parameters instead of averaging over the values correctly.
 
 ## Obtaining Slope Values
 We also provide two functions to calculate the slope of the psychometric function from the fits. These functions provide no credible intervals.
