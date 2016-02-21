@@ -1,10 +1,10 @@
-Psignifit usually defines the threshold as the point where the unscaled sigmoid reaches 50 %. Sometimes one wants to calculate thresholds for another percent correct level. To do so psignifit has an entry of the options struct:
+Psignifit usually defines the threshold as the point where the unscaled sigmoid is 0.5, i.e. half-way up its range. Sometimes one wants to calculate thresholds for another percent correct level. To do so psignifit has an entry of the options struct:
 
     options.threshPC
 
-By changing this value you may change the definition of the threshold for the whole analysis to another percent correct level on the unscaled sigmoid (ranging from 0 to 1). This will yield the full Bayesian analysis for another threshold level, including correct credible intervals.
+By changing this value you change the definition of the threshold for the whole Bayesian analysis—including credible intervals—to another percent correct level on the unscaled sigmoid (ranging from 0 to 1).
 
-However we will assume the same prior for the changed threshold as we usually do for the 50% threshold, i.e. you should be sure that the requested level lies in the range of the measured data. If you are not you should [adjust your priors](https://github.com/wichmann-lab/psignifit/wiki/Priors). 
+However, as a default psignifit 4 will still assume the same prior for the changed threshold as it does for the 50% threshold, i.e. **you** should be sure that the requested level lies in the range of the measured data. If you are not you must [adjust your priors](https://github.com/wichmann-lab/psignifit/wiki/Priors). 
 
 As an example we can fit our standard example data, searching for the 90% threshold instead.
 
