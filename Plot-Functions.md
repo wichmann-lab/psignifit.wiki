@@ -33,7 +33,7 @@ This function plots the marginal posterior density for a single parameter. As in
 
 [[images/demo_005_2.png]]
 
-The grey shadow corresponds to the chosen confidence interval and the black line shows the point estimate for the plotted parameter. The prior is also included in the plot as a grey dashed line.
+The grey shadow corresponds to the chosen confidence interval and the black line shows the point estimate for the plotted parameter. The prior is also included in the plot as a grey dashed line. The difference between the posterior and the prior is provides visual information about how much you have learned about the parameters of the psychometric function from the data. If all posteriors are very similar to the priors, you may either have insufficient data and/or have specified too narrow (specific) priors.
 
 In the _plotOptions_ struct you may set the following options with their respective default values assigned to change the behaviour of the plot:
 
