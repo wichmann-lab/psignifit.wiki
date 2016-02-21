@@ -1,8 +1,7 @@
-Here we list all fields of the option struct in the format:
+List of all fields of the option struct in the format:
 
 **options.[field]        = default Value**
 
-After it follow some explanation and allowed values.
 
 ***
 
@@ -64,7 +63,7 @@ _'MAP'_ The MAP estimator is the maximum a posteriori computed from the posterio
 
     options.estimateType   = 'MAP';
 
-_'mean'_ The posterior mean. In a Bayesian sense a more suitable estimate, the expected value of the Posterior.  
+_'mean'_ The posterior mean. For strict Bayesians the best estimate: the expected value of the Posterior. However, in our paper we show that for psychometric function fitting and the small datasets used in experimental psychology and the neurosciences, and for the our priors the MAP is preferable as default!
 
     options.estimateType   = 'mean';
 
@@ -94,7 +93,7 @@ You may specify a vector as well. If you do, the _conf_intervals_ in the result 
 
     options.confP = [.95,.9,.68,.5];
 
-will return 4 confidence intervals for each parameter for example.
+will return 4 confidence intervals for each parameter corresponding to the 95%, 90%, 68% and 50% credible intervals.
 
 ***
 
