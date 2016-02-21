@@ -1,6 +1,6 @@
 First [install](https://github.com/wichmann-lab/psignifit/wiki/Install) the toolbox. When you did so, you can fit psychometric functions as follows:
 
-Now get your data for each psychometric function in the form of a _nx3 matrix (stimulus level | nCorrect | ntotal)_. When you are done it should look something like this:
+Get your data for each psychometric function in the form of a _nx3 matrix (stimulus level | nCorrect | ntotal)_. When you are done it should look something like this:
 
     data =    [...
     0.0010,   45.0000,   90.0000;...  
@@ -17,7 +17,7 @@ Now get your data for each psychometric function in the form of a _nx3 matrix (s
     0.0080,   90.0000,   90.0000;...  
     0.0100,   90.0000,   90.0000];  
 
-Now you need a struct which allows you to change options for the fitting process. You may of course name it differently.  
+Next you need a struct which allows you to change options for the fitting process. (The name of the struct does not matter; you may name it however you like.)  
     
     options             = struct;   % initialize as an empty struct
 
@@ -25,10 +25,10 @@ Now you can set the different options with lines of the form [name].[field] as i
 
     options.sigmoidName = 'norm';   % choose a cumulative Gauss as the sigmoid  
     options.expType     = '2AFC';   % choose 2-AFC as the experiment type  
-                                % this sets the guessing rate to .5 and  
-                                % fits the rest of the parameters  
+                                    % this sets the guessing rate to .5 (fixed) and  
+                                    % fits the rest of the parameters  
 
-The other two options for _expType_ are _'YesNo'_ which enables a free upper and lower Asymptote and _'equalAsymptote'_, which assumes that the upper and the lower asymptote are equal. You find a more detailed description of the types [here](https://github.com/wichmann-lab/psignifit/wiki/Experiment-Types).
+BTW: The other two options for _expType_ are _'YesNo'_ which enables a free upper and lower Asymptote and _'equalAsymptote'_, which assumes that the upper and the lower asymptote are equal. You find a more detailed description of the types [here](https://github.com/wichmann-lab/psignifit/wiki/Experiment-Types).
 
 
 With those ingredients a simple call to psignifit will fit your function: 
