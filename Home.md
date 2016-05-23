@@ -1,6 +1,6 @@
 ### Welcome to the psignifit 4 wiki!
 
-This Wiki hosts a manual and comments on our psignifit 4 software. If you miss information, or in case of errors or questions please contact us: heiko.schuett@uni-tuebingen.de or felix.wichmann@uni-tuebingen.de
+This Wiki hosts a manual and comments on our psignifit 4 software. If you require additional information, or to report errors or questions please contact us: heiko.schuett@uni-tuebingen.de or felix.wichmann@uni-tuebingen.de
 
 1. A paper describing our method in detail and showing tests for the congruency of our method is published at _Vision Research_: 
 [Painfree and accurate Bayesian estimation of psychometric functions for (potentially) overdispersed data](http://www.sciencedirect.com/science/article/pii/S0042698916000390) by [Heiko H. Schütt](http://www.nip.uni-tuebingen.de/people/members.html), [Stefan Harmeling](http://www.cs.hhu.de/lehrstuehle-und-arbeitsgruppen/computer-vision-computer-graphics-and-pattern-recognition/unser-team/team/harmeling.html), [Jakob H. Macke](http://www.mackelab.org/people/), and [Felix A. Wichmann](http://www.nip.uni-tuebingen.de/people/members.html).
