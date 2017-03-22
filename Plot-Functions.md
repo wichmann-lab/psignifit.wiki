@@ -1,5 +1,11 @@
 Here we explain the basic plot functions of psignifit 4. Most of the functions return the handle of the axis they plotted in to enable you to plot further details and change axis properties after the plot. 
 
+Most functions require you to pass the result struct obtained from the _psignifit_ function and an additional _plotOptions_ struct, which allows you to pass options to format the plot. To initialize an empty struct use the following command as for the _options_ struct for the initial fitting:
+
+    plotOptions = struct;
+
+Different plotting functions use different fields of this struct as discribed below.
+
 ## plotPsych 
 This function plots the fitted psychometric function with the measured data. It takes the _result_ struct you want to plot and an optional _plotOptions_ struct with plotting options as input.
 
@@ -27,13 +33,13 @@ The following fields of the _plotOptions_ struct may be provided (the value give
     plotOptions.CIthresh       = false;                % plot a confidence interval at threshold
 
 ## plotMarginal
-This function plots the marginal posterior density for a single parameter. As input it requires a results struct, the parameter to plot and optionally a handle to an axis to plot in and an options struct. (As usual _1 = threshold, 2 = width, 3 = lambda, 4 = gamma, 5 = sigma_)
+This function plots the marginal posterior density for a single parameter. As input it requires a results struct, the parameter to plot _dim_ and an options struct. (As usual possible values for _dim_ are: _1 = threshold, 2 = width, 3 = lambda, 4 = gamma, 5 = sigma_)
 
     plotMarginal(result,dim,plotOptions)
 
 [[images/demo_005_2.png]]
 
-The grey shadow corresponds to the chosen confidence interval and the black line shows the point estimate for the plotted parameter. The prior is also included in the plot as a grey dashed line. The difference between the posterior and the prior is provides visual information about how much you have learned about the parameters of the psychometric function from the data. If all posteriors are very similar to the priors, you may either have insufficient data and/or have specified too narrow (specific) priors.
+The grey shadow corresponds to the chosen confidence interval and the black line shows the point estimate for the plotted parameter. The prior is also included in the plot as a grey dashed line. The difference between the posterior and the prior provides visual information about how much you have learned about the parameters of the psychometric function from the data. If all posteriors are very similar to the priors, you may either have insufficient data and/or have specified too narrow (specific) priors.
 
 In the _plotOptions_ struct you may set the following options with their respective default values assigned to change the behaviour of the plot:
 
@@ -51,7 +57,7 @@ In the _plotOptions_ struct you may set the following options with their respect
 
 
 ## plot2D
-This plots 2 dimensional posterior marginals. As input this function expects the result struct, two numbers for the two parameters to plot against each other and optionally a handle h to the axis to plot in and an options struct for further options.
+This plots 2 dimensional posterior marginals. As input this function expects the result struct, two numbers for the two parameters to plot against each other (y=_par1_, x=_par2) and optionally an options struct for further options.
 
     plot2D(result,par1,par2,plotOptions)
 
