@@ -1,6 +1,6 @@
 First [install](https://github.com/wichmann-lab/psignifit/wiki/Install) the toolbox. After successful installation of psignifit 4 you can fit psychometric functions as follows:
 
-First get your data for each psychometric function in the form of a _nx3 matrix (stimulus level | nCorrect | ntotal)_. It should look something like this example dataset:
+In MATLAB, first get your data for each psychometric function in the form of a _nx3 matrix (stimulus level | nCorrect | ntotal)_. It should look something like this example dataset:
 
     data =    [...
     0.0010,   45.0000,   90.0000;...  
@@ -35,12 +35,12 @@ With those ingredients a simple call to psignifit will fit your function:
     
     result = psignifit(data,options);
 
-You can find a complete list of the possible options [here](https://github.com/wichmann-lab/psignifit/wiki/the-options-struct).
+You can find a complete list of the [possible options](https://github.com/wichmann-lab/psignifit/wiki/the-options-struct) in this wiki.
 
 _result_ is a struct which contains all information obtained from fitting your data. Perhaps of primary interest are the fit and the confidence intervals:
 
     result.Fit
-    result.conf_intervals
+    result.conf_Intervals
 
 This gives you the basic result of your fit. The five values reported are:
 
@@ -49,6 +49,8 @@ This gives you the basic result of your fit. The five values reported are:
 3. _lambda_, the upper asymptote/lapse rate
 4. _gamma_, the lower asymptote/guess rate
 5. _eta_, scaling the extra variance introduced (a value near zero indicates your data to be basically binomially distributed, whereas values near one indicate severely overdispersed data)
+
+The variable conf_Intervals returns credible intervals for the values provided in options.confP. By default these are  68%, 90% and 95%. With default settings you should thus receive a 5x2x3 array, which contains 3 sets of confidence intervals (lower and upper end = 2 values) for each of the 5 parameters. 
 
 We provide some basic plotting of the psychometric function and the posterior with the [plotting functions](https://github.com/wichmann-lab/psignifit/wiki/Plot-Functions).
 
