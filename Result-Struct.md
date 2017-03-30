@@ -10,7 +10,7 @@ Which kind of fit was performed is determined by the options you set. It might b
 
 **res.conf_Intervals = confidence intervals for the fit**
 
-The confidence intervals for the 5 parameters. Again the order of reported parameters is  [_threshold,width,lambda,gamma,eta_]
+The credible intervals for the 5 parameters. Again the order of reported parameters is  [_threshold,width,lambda,gamma,eta_]. Along the third dimension you find this credible intervals for the different confidence levels as set in _options.confP_. 
 
 ***
 
