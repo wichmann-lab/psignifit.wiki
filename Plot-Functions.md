@@ -87,3 +87,16 @@ As a tool this function plots the used priors of the provided result struct.
     plotPrior(result)
 
 [[images/demo_005_5.png]]
+
+## Plotting multiple functions 
+To plot multiple functions and access the individual ones to produce legends or change individual ones the functions plotPsych and plotMarginal return handles to the line objects they plot. For example a legend with individual entries for two functions can be created like this:
+
+    plotOptions.lineColor = [1,0,0]
+    [hline,hdata] = plotPsych(res);
+    hold on
+    [hline2,hdata2] = plotPsych(res2,plotOptions);
+    legend([hline,hline2],'Fit1','Fit2')
+
+[[images/MultipleFun.png]]
+
+Also this allows you to change the attributes of the plotted line after plotting. The same goes for plotting multiple marginals in one plot using plotMarginal.
