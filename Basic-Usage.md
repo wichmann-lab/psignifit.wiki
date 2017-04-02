@@ -35,7 +35,7 @@ With those ingredients a simple call to psignifit will fit your function:
     
     result = psignifit(data,options);
 
-You can find a complete list of the [possible options](https://github.com/wichmann-lab/psignifit/wiki/the-options-struct) in this wiki.
+You can find a complete list of the [possible options](hhttps://github.com/wichmann-lab/psignifit/wiki/Options-Struct) in this wiki.
 
 _result_ is a struct which contains all information obtained from fitting your data. Perhaps of primary interest are the fit and the confidence intervals:
 
