@@ -1,3 +1,8 @@
+## Directly Using the Fitted Parameters
+Psignifit directly returns a point estimate and credible intervals for the threshold and width of the psychometric function in _result.Fit_ and _result.conf_Intervals_. The threshold provided there corresponds to the stimulus level where the unscaled sigmoid reaches the level specified in options.threshPC (default = 0.5). Thus, by default this returns the stimulus level where the psychometric function is half the way between the two asymptotes. 
+
+The values returned in the fit structure are directly taken from the Bayesian analysis, are the ones we evaluated in our paper and are also used for plotting. Thus if you do not have specific reasons to use a different definition of the threshold and width or slope, we recommend to use these values for further analysis. If you require other definitions for your analysis the following functions should provide it. 
+
 ## Obtaining Threshold Values 
 For comparison to other estimation techniques we provide functions to calculate thresholds at any given proportion correct. 
 
