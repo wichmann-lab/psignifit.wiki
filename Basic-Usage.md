@@ -50,7 +50,7 @@ This gives you the basic result of your fit. The five values reported are:
 4. _gamma_, the lower asymptote/guess rate
 5. _eta_, scaling the extra variance introduced (a value near zero indicates your data to be basically binomially distributed, whereas values near one indicate severely overdispersed data)
 
-The variable conf_Intervals returns credible intervals for the values provided in options.confP. By default these are  68%, 90% and 95%. With default settings you should thus receive a 5x2x3 array, which contains 3 sets of confidence intervals (lower and upper end = 2 values) for each of the 5 parameters. 
+The variable conf_Intervals returns credible intervals for the values provided in options.confP. By default these are  95%, 90% and 68%. With default settings you should thus receive a 5x2x3 array, which contains 3 sets of confidence intervals (lower and upper end = 2 values) for each of the 5 parameters. 
 
 We provide some basic plotting of the psychometric function and the posterior with the [plotting functions](https://github.com/wichmann-lab/psignifit/wiki/Plot-Functions).
 
