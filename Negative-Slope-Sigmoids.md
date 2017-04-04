@@ -1,10 +1,12 @@
-Psignifit 4 now supports the fitting of psychometric functions with negative slope. This was not described in our paper and not tested in similar detail. However, for symmetry reasons we believe it is quite save to assume that all estimations work as accurately as for the functions with positive slope.
+Psignifit 4 now supports the fitting of psychometric functions with negative slope. This was not described in our paper and not tested in similar detail. However, for symmetry reasons we believe it is quite save to assume that all estimations work as accurately as for the functions with positive slope. 
 
-To fit a function with negative slope simply replace the name of the sigmoid in the _options_ struct with 'neg_[sigmoid name]'. As an example:
+Psignifit 4 does not detect whether the slope should be positive or negative. You need to provide this information to it by choosing the appropriate sigmoid in options.sigmoidName : To fit a function with negative slope simply replace the name of the sigmoid in the _options_ struct with 'neg_[sigmoid name]'. As an example:
 
     options.sigmoidName = 'neg_gauss'
 
 This kind of call works for all sigmoids and sets the unscaled 'neg_' sigmoid to one minus the original sigmoid.  
+
+When fitting functions with negative slope all utility functions, changing the threshold definition, etc. work as with the 'normal' positive slope functions.
 
 To illustrate the fitting of negative slope functions we first need data which can be sensibly fit by a function with negative slope:
 
@@ -37,6 +39,5 @@ Which yields the following plot:
 
 
 
-**A Note to users of older psignifit versions (2.5. and 3.x)**
 
- Psignifit 4 does not detect whether the slope should be positive or negative. You need to provide this information to it by choosing the appropriate sigmoid in options.sigmoidName.
+ 
