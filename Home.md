@@ -5,7 +5,7 @@ This Wiki hosts a manual and comments on our psignifit 4 software. If you requir
 1. A paper describing our method in detail and showing tests for the congruency of our method is published at _Vision Research_: 
 [Painfree and accurate Bayesian estimation of psychometric functions for (potentially) overdispersed data](http://www.sciencedirect.com/science/article/pii/S0042698916000390) by [Heiko H. Schütt](http://www.nip.uni-tuebingen.de/people/members.html), [Stefan Harmeling](http://www.cs.hhu.de/lehrstuehle-und-arbeitsgruppen/computer-vision-computer-graphics-and-pattern-recognition/unser-team/team/harmeling.html), [Jakob H. Macke](http://www.mackelab.org/people/), and [Felix A. Wichmann](http://www.nip.uni-tuebingen.de/people/members.html).
 
-2. We are working on a python clone of psignifit 4, and we anticipate it to be released this summer (July or August 2016).
+2. A clone of our toolbox in python is available at [https://github.com/wichmann-lab/python-psignifit](https://github.com/wichmann-lab/python-psignifit)
 
 ### Where to start?
 First, [install](https://github.com/wichmann-lab/psignifit/wiki/Install) the toolbox.
