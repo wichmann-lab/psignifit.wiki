@@ -20,3 +20,5 @@ We would like to thank previous members of the Wichmann-lab who were involved in
 
 Furthermore, our thanks go to the reviewers of our manuscript and the students and colleagues who read the paper or tested the software and provided feedback:
 Nicole Eichert, Frank Jäkel, David Janssen, Britta Lewke, Lars Rothkegel, Joshua Solomon, Hans Strasburger, Tom Wallis, Uli Wannek, Christian Wolf and Bei Xiao
+
+Finally we thank the user "wrongu" for an additional plotting function.
