@@ -9,7 +9,7 @@ As psychometric functions are most commonly used for performance data we call th
 * the threshold m: The level where moved half-way from guessing to maximum performance
 * the width w: The difference between the 5% and the 95% level of the function
 * the lapse rate lambda: How many incorrect responses are given at maximum performance
-* the guessing rate gamma: How many correct responses are given at infinitely low or 0 stimulus level
+* the guess rate gamma: How many correct responses are given at infinitely low or 0 stimulus level
 
 Of these the threshold m and width w are usually of much higher interest. Lambda and gamma are usually given by the experimental design or expected to be close to 0.
  
